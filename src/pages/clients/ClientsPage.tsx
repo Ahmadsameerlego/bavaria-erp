@@ -81,8 +81,8 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
       {/* Header Bar & Create Trigger */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <UserCheck className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <UserCheck className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>قائمة العملاء والشراكات ({clients.length})</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -95,7 +95,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
             setClientToEdit(null);
             setIsFormModalOpen(true);
           }}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4" />
           <span>{t('newClient')}</span>
@@ -111,7 +111,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
             placeholder="ابحث باسم العميل، الهاتف، أو البريد..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
           />
           <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
@@ -122,7 +122,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
           <select
             value={filterType}
             onChange={(e) => setFilterType(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع التصنيفات</option>
             <option value="VIP Corporate">شركات كبرى VIP</option>
@@ -151,7 +151,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
             return (
               <div
                 key={client.id}
-                className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/30 shadow-xs transition-all flex flex-col justify-between"
+                className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/30 shadow-xs transition-all flex flex-col justify-between"
               >
                 <div>
                   {/* Top Client Header */}
@@ -160,13 +160,13 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
                       <img
                         src={client.avatar}
                         alt={client.name}
-                        className="w-12 h-12 rounded-xl object-cover border border-[#5A0718]/30 shrink-0"
+                        className="w-12 h-12 rounded-xl object-cover border border-[#008B8B]/30 shrink-0"
                       />
                       <div>
-                        <h3 className="text-sm font-bold text-[var(--text-main)] hover:text-[#5A0718] transition-colors cursor-pointer" onClick={() => setSelectedClientForDetails(client)}>
+                        <h3 className="text-sm font-bold text-[var(--text-main)] hover:text-[#008B8B] transition-colors cursor-pointer" onClick={() => setSelectedClientForDetails(client)}>
                           {language === 'ar' ? client.name : client.nameEn}
                         </h3>
-                        <span className="inline-block text-[10px] font-semibold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 px-2 py-0.5 rounded mt-0.5">
+                        <span className="inline-block text-[10px] font-semibold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 px-2 py-0.5 rounded mt-0.5">
                           {language === 'ar' ? client.typeAr : client.type}
                         </span>
                       </div>
@@ -177,16 +177,16 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
                   <div className="space-y-1.5 text-xs text-[var(--text-muted)] my-4">
                     {client.companyName && (
                       <div className="flex items-center gap-2">
-                        <Building2 className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                        <Building2 className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                         <span className="font-medium text-[var(--text-main)]">{client.companyName}</span>
                       </div>
                     )}
                     <div className="flex items-center gap-2">
-                      <Phone className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                      <Phone className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                       <span className="font-mono">{client.phone}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Mail className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                      <Mail className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                       <span className="font-mono truncate">{client.email}</span>
                     </div>
                   </div>
@@ -218,7 +218,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
                         setClientToEdit(client);
                         setIsFormModalOpen(true);
                       }}
-                      className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#5A0718] hover:bg-[var(--bg-surface-hover)] transition-colors"
+                      className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#008B8B] hover:bg-[var(--bg-surface-hover)] transition-colors"
                       title="تعديل"
                     >
                       <Edit2 className="w-4 h-4" />

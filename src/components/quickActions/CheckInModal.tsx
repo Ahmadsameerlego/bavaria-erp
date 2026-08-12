@@ -60,11 +60,11 @@ export const CheckInModal: React.FC<CheckInModalProps> = ({
     >
       <form onSubmit={handleCheckIn} className="space-y-4">
         {/* Project Target Info */}
-        <div className="p-3.5 rounded-xl bg-[#5A0718]/5 dark:bg-white/5 border border-[#5A0718]/15 space-y-1">
+        <div className="p-3.5 rounded-xl bg-[#008B8B]/5 dark:bg-white/5 border border-[#008B8B]/15 space-y-1">
           <div className="text-[11px] font-semibold text-[var(--text-muted)]">المشروع المستهدف:</div>
           <div className="text-xs font-bold text-[var(--text-main)]">{project.name}</div>
           <div className="text-[11px] text-[var(--text-muted)] flex items-center gap-1 font-mono">
-            <MapPin className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+            <MapPin className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>{project.location}</span>
           </div>
         </div>
@@ -77,7 +77,7 @@ export const CheckInModal: React.FC<CheckInModalProps> = ({
           <select
             value={selectedWorkerId}
             onChange={(e) => setSelectedWorkerId(e.target.value)}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             {employees.map((emp) => (
               <option key={emp.id} value={emp.id}>

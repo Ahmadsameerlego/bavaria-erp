@@ -20,7 +20,7 @@ export const LoadingSpinner: React.FC<LoadingSpinnerProps> = ({
   const content = (
     <div className="flex flex-col items-center justify-center p-6 text-center">
       <div
-        className={`${spinnerSize} rounded-full border-t-[#5A0718] border-r-transparent border-b-[#5A0718]/30 border-l-transparent animate-spin`}
+        className={`${spinnerSize} rounded-full border-t-[#008B8B] border-r-transparent border-b-[#008B8B]/30 border-l-transparent animate-spin`}
       />
       {label && (
         <span className="text-xs font-medium text-[var(--text-muted)] mt-3 tracking-wide">

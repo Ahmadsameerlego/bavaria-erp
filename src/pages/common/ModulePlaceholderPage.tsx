@@ -197,17 +197,17 @@ export const ModulePlaceholderPage: React.FC<ModulePlaceholderPageProps> = ({ ro
       {/* Top Professional Banner */}
       <div className="p-8 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-strong)] shadow-lg text-right relative overflow-hidden">
         <div className="flex items-start gap-4">
-          <div className="w-14 h-14 rounded-2xl bg-[#5A0718] text-[#F3EEE4] flex items-center justify-center shrink-0 shadow-md">
+          <div className="w-14 h-14 rounded-2xl bg-[#008B8B] text-[#F3EEE4] flex items-center justify-center shrink-0 shadow-md">
             <IconComponent className="w-7 h-7" />
           </div>
 
           <div className="flex-1">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#5A0718]/10 text-[#5A0718] dark:text-[#F3EEE4] text-xs font-bold mb-2">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#008B8B]/10 text-[#008B8B] dark:text-[#F3EEE4] text-xs font-bold mb-2">
               <Sparkles className="w-3.5 h-3.5" />
               <span>{t('placeholderBadge')}</span>
             </div>
 
-            <h2 className="text-xl sm:text-2xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight">
               {language === 'ar' ? meta.titleAr : meta.titleEn}
             </h2>
 
@@ -230,7 +230,7 @@ export const ModulePlaceholderPage: React.FC<ModulePlaceholderPageProps> = ({ ro
       {/* Planned Feature Blueprint Grid */}
       <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-6 shadow-xs">
         <h3 className="text-sm font-bold text-[var(--text-main)] mb-4 flex items-center gap-2">
-          <Layers className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <Layers className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
           <span>{t('placeholderFeatureTitle')}</span>
         </h3>
 
@@ -240,7 +240,7 @@ export const ModulePlaceholderPage: React.FC<ModulePlaceholderPageProps> = ({ ro
               key={idx}
               className="p-3.5 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center gap-3 text-xs font-semibold text-[var(--text-main)]"
             >
-              <div className="w-2 h-2 rounded-full bg-[#5A0718] dark:bg-[#F3EEE4]" />
+              <div className="w-2 h-2 rounded-full bg-[#008B8B] dark:bg-[#F3EEE4]" />
               <span>{feat}</span>
             </div>
           ))}
@@ -251,7 +251,7 @@ export const ModulePlaceholderPage: React.FC<ModulePlaceholderPageProps> = ({ ro
       <div className="flex justify-center pt-2">
         <button
           onClick={() => onNavigate('/dashboard')}
-          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md active:scale-95 cursor-pointer"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md active:scale-95 cursor-pointer"
         >
           <span>{t('placeholderBackToDashboard')}</span>
           <ArrowIcon className="w-4 h-4" />

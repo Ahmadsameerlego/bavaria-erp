@@ -67,8 +67,8 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <ShoppingBag className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <ShoppingBag className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>أوامر الشراء والتوريد (Purchase Orders - POs)</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -85,7 +85,7 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
             placeholder="ابحث برقم الأمر PO، اسم المورد، أو المشروع..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
           />
           <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
@@ -95,7 +95,7 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
           <select
             value={selectedProjectId}
             onChange={(e) => setSelectedProjectId(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع المشاريع</option>
             {projects.map(p => (
@@ -106,7 +106,7 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
           <select
             value={selectedPaymentStatus}
             onChange={(e) => setSelectedPaymentStatus(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع حالات السداد</option>
             <option value="Unpaid">Unpaid (غير مسدد / ملتزم به)</option>
@@ -128,12 +128,12 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
           {filteredPurchases.map((po) => (
             <div
               key={po.id}
-              className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/40 shadow-xs transition-all flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/40 shadow-xs transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3 mb-3">
                   <div>
-                    <span className="font-mono text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4]">{po.code}</span>
+                    <span className="font-mono text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4]">{po.code}</span>
                     <h3 className="text-xs font-bold text-[var(--text-main)] mt-0.5">{po.supplierName}</h3>
                   </div>
                   <span className={`px-2.5 py-1 rounded-full text-[10px] font-bold ${
@@ -175,7 +175,7 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
                       onClick={() => setAttachReceiptTarget(po)}
                       className="w-full py-1.5 rounded-lg border border-dashed border-[var(--border-strong)] text-[11px] font-semibold text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)] flex items-center justify-center gap-1 cursor-pointer"
                     >
-                      <Upload className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                      <Upload className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                       <span>إرفاق الفاتورة / الإيصال</span>
                     </button>
                   )}
@@ -186,7 +186,7 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
               <div className="pt-3 mt-4 border-t border-[var(--border-subtle)] flex items-center justify-between">
                 <button
                   onClick={() => setViewItemsTarget(po)}
-                  className="text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] hover:underline"
+                  className="text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] hover:underline"
                 >
                   تفاصيل البنود ({po.items.length})
                 </button>
@@ -287,9 +287,9 @@ export const PurchasesPage: React.FC<PurchasesPageProps> = ({ onNavigate, onShow
               </table>
             </div>
 
-            <div className="p-3 rounded-xl bg-[#5A0718]/10 text-xs flex items-center justify-between font-bold">
+            <div className="p-3 rounded-xl bg-[#008B8B]/10 text-xs flex items-center justify-between font-bold">
               <span>الإجمالي الكلي لأمر الشراء:</span>
-              <span className="font-mono text-sm text-[#5A0718] dark:text-[#F3EEE4]">{viewItemsTarget.totalAmount.toLocaleString()} ج.م</span>
+              <span className="font-mono text-sm text-[#008B8B] dark:text-[#F3EEE4]">{viewItemsTarget.totalAmount.toLocaleString()} ج.م</span>
             </div>
           </div>
         </Modal>

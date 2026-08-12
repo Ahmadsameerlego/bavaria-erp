@@ -13,7 +13,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
   const { t, dir, language, setLanguage } = useLanguage();
   const { login, isLoading } = useAuth();
 
-  const [email, setEmail] = useState('admin@luxnest.com');
+  const [email, setEmail] = useState('admin@bavaria-id.com');
   const [password, setPassword] = useState('demo123');
   const [rememberMe, setRememberMe] = useState(true);
   const [errors, setErrors] = useState<{ email?: string; password?: string; general?: string }>({});
@@ -52,10 +52,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
 
   const fillDemoUser = (userType: 'admin' | 'designer') => {
     if (userType === 'admin') {
-      setEmail('admin@luxnest.com');
+      setEmail('admin@bavaria-id.com');
       setPassword('demo123');
     } else {
-      setEmail('designer@luxnest.com');
+      setEmail('designer@bavaria-id.com');
       setPassword('demo123');
     }
     setErrors({});
@@ -64,13 +64,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
   const ArrowIcon = dir === 'rtl' ? ArrowLeft : ArrowRight;
 
   return (
-    <div className="min-h-screen w-full flex bg-[#FAF8F5] dark:bg-[#11080A] text-[#2A171C] dark:text-[#F3EEE4] transition-colors">
+    <div className="min-h-screen w-full flex bg-[#F8FAFC] dark:bg-[#0B0F19] text-[#0F172A] dark:text-[#F8FAFC] transition-colors">
       {/* Visual Architectural Showcase (Left in LTR, Right in RTL) */}
-      <div className="hidden lg:flex lg:w-1/2 bg-[#5A0718] relative flex-col justify-between p-12 overflow-hidden text-[#F3EEE4]">
-        <div className="absolute inset-0 bg-grid-pattern opacity-10 pointer-events-none" />
+      <div className="hidden lg:flex lg:w-1/2 bg-[#0F172A] relative flex-col justify-between p-12 overflow-hidden text-[#F8FAFC] border-r border-teal-900/30">
+        <div className="absolute inset-0 bg-grid-pattern opacity-20 pointer-events-none" />
         {/* Decorative architectural circle accent */}
-        <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full border border-white/10 pointer-events-none" />
-        <div className="absolute -bottom-40 -right-40 w-[500px] h-[500px] rounded-full border border-white/10 pointer-events-none" />
+        <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full border border-teal-500/20 pointer-events-none" />
+        <div className="absolute -bottom-40 -right-40 w-[500px] h-[500px] rounded-full border border-teal-500/20 pointer-events-none" />
 
         {/* Top Branding */}
         <div className="relative z-10">
@@ -79,19 +79,19 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
 
         {/* Center Editorial Quote */}
         <div className="relative z-10 max-w-lg space-y-6 my-auto">
-          <div className="w-12 h-1 bg-[#F3EEE4] mb-6" />
-          <h2 className="text-3xl font-serif leading-snug tracking-tight">
+          <div className="w-12 h-1 bg-[#008B8B] mb-6 rounded-full" />
+          <h2 className="text-3xl font-sans font-bold leading-snug tracking-tight">
             "التصميم المعماري ليس مجرد توزيع فراغات، بل صياغة تجارب حية تتنفس بالجمال والدقة."
           </h2>
-          <p className="text-sm font-sans text-white/70 leading-relaxed">
-            المنظومة الإدارية المتكاملة لمشاريع الهندسة المعمارية والتصميم الداخلي والديكور المتقدم.
+          <p className="text-sm font-sans text-slate-300 leading-relaxed">
+            المنظومة الإدارية المتكاملة لمشاريع التصميم والابتكار الهندسي والديكور المتقدم.
           </p>
         </div>
 
         {/* Bottom Metadata */}
-        <div className="relative z-10 flex items-center justify-between text-xs text-white/50 border-t border-white/15 pt-6">
-          <span>LUXNEST Architectural ERP • Demo Edition</span>
-          <span>© 2026 LUXNEST Studio</span>
+        <div className="relative z-10 flex items-center justify-between text-xs text-slate-400 border-t border-slate-800 pt-6">
+          <span>BAVARIA Innovations Designs . BID ERP • Demo Edition</span>
+          <span>© 2026 BAVARIA Studio</span>
         </div>
       </div>
 
@@ -104,7 +104,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
           </div>
           <button
             onClick={() => setLanguage(language === 'ar' ? 'en' : 'ar')}
-            className="text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[#5A0718] dark:hover:text-[#F3EEE4] transition-colors"
+            className="text-xs font-semibold px-3 py-1.5 rounded-lg border border-[var(--border-subtle)] text-[var(--text-muted)] hover:text-[#008B8B] dark:hover:text-[#F8FAFC] transition-colors"
           >
             {language === 'ar' ? 'English' : 'العربية'}
           </button>
@@ -113,7 +113,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
         {/* Login Form Center Container */}
         <div className="max-w-md w-full mx-auto my-auto py-8">
           <div className="mb-8 text-right">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#008B8B] dark:text-[#14B8A6] tracking-tight">
               {t('loginTitle')}
             </h2>
             <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-2 leading-relaxed">
@@ -146,7 +146,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
                   placeholder={t('emailPlaceholder')}
                   className={`w-full px-4 py-3 text-xs bg-[var(--bg-surface)] border ${
                     errors.email ? 'border-rose-500' : 'border-[var(--border-strong)]'
-                  } rounded-xl text-[var(--text-main)] focus:outline-none focus:border-[#5A0718] transition-colors`}
+                  } rounded-xl text-[var(--text-main)] focus:outline-none focus:border-[#008B8B] transition-colors`}
                 />
                 <Mail className="w-4 h-4 text-[var(--text-muted)] absolute left-3 rtl:left-3 ltr:right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
               </div>
@@ -164,7 +164,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
                 <button
                   type="button"
                   onClick={() => onNavigate('/forgot-password')}
-                  className="text-xs text-[#5A0718] dark:text-[#F3EEE4] hover:underline font-semibold"
+                  className="text-xs text-[#008B8B] dark:text-[#14B8A6] hover:underline font-semibold"
                 >
                   {t('forgotPasswordLink')}
                 </button>
@@ -180,7 +180,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
                   placeholder={t('passwordPlaceholder')}
                   className={`w-full px-4 py-3 text-xs bg-[var(--bg-surface)] border ${
                     errors.password ? 'border-rose-500' : 'border-[var(--border-strong)]'
-                  } rounded-xl text-[var(--text-main)] focus:outline-none focus:border-[#5A0718] transition-colors`}
+                  } rounded-xl text-[var(--text-main)] focus:outline-none focus:border-[#008B8B] transition-colors`}
                 />
                 <Lock className="w-4 h-4 text-[var(--text-muted)] absolute left-3 rtl:left-3 ltr:right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
               </div>
@@ -196,7 +196,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
                 id="remember"
                 checked={rememberMe}
                 onChange={(e) => setRememberMe(e.target.checked)}
-                className="w-4 h-4 rounded accent-[#5A0718] cursor-pointer"
+                className="w-4 h-4 rounded accent-[#008B8B] cursor-pointer"
               />
               <label htmlFor="remember" className="text-xs text-[var(--text-muted)] cursor-pointer select-none">
                 {t('rememberMe')}
@@ -207,7 +207,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full flex items-center justify-center gap-2 py-3 px-6 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] active:scale-[0.99] transition-all shadow-md disabled:opacity-70 cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 py-3 px-6 rounded-xl font-bold text-xs text-white bg-[#008B8B] hover:bg-[#0F766E] active:scale-[0.99] transition-all shadow-md disabled:opacity-70 cursor-pointer"
             >
               {isLoading ? (
                 <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
@@ -221,8 +221,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
           </form>
 
           {/* Interactive Demo Credentials Box */}
-          <div className="mt-8 p-4 rounded-xl bg-[#5A0718]/5 dark:bg-white/5 border border-[#5A0718]/15 dark:border-white/10">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] mb-3">
+          <div className="mt-8 p-4 rounded-xl bg-[#008B8B]/5 dark:bg-white/5 border border-[#008B8B]/20 dark:border-white/10">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#008B8B] dark:text-[#14B8A6] mb-3">
               <ShieldCheck className="w-4 h-4" />
               <span>{t('demoCredentialsTitle')}</span>
             </div>
@@ -230,39 +230,39 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => fillDemoUser('admin')}
-                className="w-full text-right p-2.5 rounded-lg bg-[var(--bg-surface)] hover:bg-[#5A0718]/10 transition-colors border border-[var(--border-subtle)] flex items-center justify-between text-xs cursor-pointer"
+                className="w-full text-right p-2.5 rounded-lg bg-[var(--bg-surface)] hover:bg-[#008B8B]/10 transition-colors border border-[var(--border-subtle)] flex items-center justify-between text-xs cursor-pointer"
               >
                 <div>
                   <div className="font-bold text-[var(--text-main)]">مدير النظام (Admin)</div>
-                  <div className="text-[11px] text-[var(--text-muted)] font-mono">admin@luxnest.com / demo123</div>
+                  <div className="text-[11px] text-[var(--text-muted)] font-mono">admin@bavaria-id.com / demo123</div>
                 </div>
-                <CheckCircle2 className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4] opacity-60" />
+                <CheckCircle2 className="w-4 h-4 text-[#008B8B] dark:text-[#14B8A6] opacity-80" />
               </button>
               <button
                 type="button"
                 onClick={() => fillDemoUser('designer')}
-                className="w-full text-right p-2.5 rounded-lg bg-[var(--bg-surface)] hover:bg-[#5A0718]/10 transition-colors border border-[var(--border-subtle)] flex items-center justify-between text-xs cursor-pointer"
+                className="w-full text-right p-2.5 rounded-lg bg-[var(--bg-surface)] hover:bg-[#008B8B]/10 transition-colors border border-[var(--border-subtle)] flex items-center justify-between text-xs cursor-pointer"
               >
                 <div>
                   <div className="font-bold text-[var(--text-main)]">المصممة الرئيسية (Designer)</div>
-                  <div className="text-[11px] text-[var(--text-muted)] font-mono">designer@luxnest.com / demo123</div>
+                  <div className="text-[11px] text-[var(--text-muted)] font-mono">designer@bavaria-id.com / demo123</div>
                 </div>
-                <CheckCircle2 className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4] opacity-60" />
+                <CheckCircle2 className="w-4 h-4 text-[#008B8B] dark:text-[#14B8A6] opacity-80" />
               </button>
               <button
                 type="button"
                 onClick={() => {
-                  setEmail('client@demo.com');
+                  setEmail('client@bavaria-id.com');
                   setPassword('demo123');
                   setErrors({});
                 }}
-                className="w-full text-right p-2.5 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 transition-colors border border-amber-500/30 flex items-center justify-between text-xs cursor-pointer"
+                className="w-full text-right p-2.5 rounded-lg bg-teal-500/10 hover:bg-teal-500/20 transition-colors border border-teal-500/30 flex items-center justify-between text-xs cursor-pointer"
               >
                 <div>
-                  <div className="font-bold text-amber-800 dark:text-amber-300">منظور العميل (Client Portal Demo)</div>
-                  <div className="text-[11px] text-[var(--text-muted)] font-mono">client@demo.com / demo123</div>
+                  <div className="font-bold text-teal-700 dark:text-teal-300">منظور العميل (Client Portal Demo)</div>
+                  <div className="text-[11px] text-[var(--text-muted)] font-mono">client@bavaria-id.com / demo123</div>
                 </div>
-                <CheckCircle2 className="w-4 h-4 text-amber-600 opacity-80" />
+                <CheckCircle2 className="w-4 h-4 text-teal-600 opacity-90" />
               </button>
             </div>
           </div>
@@ -270,7 +270,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigate }) => {
 
         {/* Footer */}
         <div className="text-center text-[11px] text-[var(--text-muted)]">
-          نظام لوكس نِست الإداري للمقاولات والتصميم الداخلي • النسخة التجريبية 2026
+          نظام بافاريا للإبتكار والتصميم الإداري • BAVARIA Innovations Designs . BID • 2026
         </div>
       </div>
     </div>

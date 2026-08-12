@@ -153,7 +153,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
       <button
         type="submit"
         form="project-form-element"
-        className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+        className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
       >
         {t('save')}
       </button>
@@ -181,7 +181,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               placeholder="مثال: فيلّا النور السكنية - التجمع الخامس"
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -194,7 +194,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               placeholder="Villa Al Noor Residence"
               value={formData.nameEn}
               onChange={(e) => setFormData({ ...formData, nameEn: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -207,7 +207,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
             <select
               value={formData.clientId}
               onChange={(e) => handleClientSelect(e.target.value)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {clients.map(c => (
                 <option key={c.id} value={c.id}>
@@ -224,7 +224,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
             <select
               value={formData.category}
               onChange={(e) => setFormData({ ...formData, category: e.target.value as Project['category'] })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Interior Design">{t('catInteriorDesign')}</option>
               <option value="Architecture">{t('catArchitecture')}</option>
@@ -245,7 +245,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               placeholder="18,200,000"
               value={formData.contractValue}
               onChange={(e) => setFormData({ ...formData, contractValue: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -259,7 +259,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               placeholder="14,500,000"
               value={formData.initialBudget}
               onChange={(e) => setFormData({ ...formData, initialBudget: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -272,7 +272,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
             <select
               value={formData.responsibleEngineerId}
               onChange={(e) => handleEngineerSelect(e.target.value)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {engineers.map(eng => (
                 <option key={eng.id} value={eng.id}>
@@ -289,7 +289,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
             <select
               value={formData.status}
               onChange={(e) => handleStatusSelect(e.target.value as ProjectStatus)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Planning">Planning (قيد التخطيط)</option>
               <option value="Design">Design (قيد التصميم)</option>
@@ -309,7 +309,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               placeholder="القاهرة - التجمع الخامس"
               value={formData.location}
               onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -323,7 +323,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               type="date"
               value={formData.startDate}
               onChange={(e) => setFormData({ ...formData, startDate: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -335,7 +335,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
               type="date"
               value={formData.expectedCompletion}
               onChange={(e) => setFormData({ ...formData, expectedCompletion: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -349,7 +349,7 @@ export const ProjectFormModal: React.FC<ProjectFormModalProps> = ({
             placeholder="شرح مختصر لمواصفات التصميم والخدمات المطلوبة..."
             value={formData.description}
             onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
       </form>

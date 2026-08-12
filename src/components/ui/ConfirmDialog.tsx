@@ -36,8 +36,8 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
     },
     info: {
       icon: Info,
-      iconBg: 'bg-[#5A0718]/10 text-[#5A0718] dark:text-[#F3EEE4] border-[#5A0718]/20',
-      btnBg: 'bg-[#5A0718] hover:bg-[#72091F] text-[#F3EEE4]'
+      iconBg: 'bg-[#008B8B]/10 text-[#008B8B] dark:text-[#F3EEE4] border-[#008B8B]/20',
+      btnBg: 'bg-[#008B8B] hover:bg-[#0F766E] text-[#F3EEE4]'
     }
   }[variant];
 

@@ -49,8 +49,8 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <UserCheck className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <UserCheck className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>سجل الحضور والانصراف والبصمة الجغرافية</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -73,7 +73,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
           onClick={() => setActiveTab('site')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
             activeTab === 'site'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -85,7 +85,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
           onClick={() => setActiveTab('office')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
             activeTab === 'office'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -104,7 +104,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
                 placeholder="ابحث باسم العامل، المشروع، أو الموقع..."
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+                className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
               />
               <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
             </div>
@@ -114,7 +114,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
               <select
                 value={selectedProjectId}
                 onChange={(e) => setSelectedProjectId(e.target.value)}
-                className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="ALL">جميع المشاريع</option>
                 {projects.map(p => (
@@ -152,7 +152,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
                       <tr key={rec.id} className="hover:bg-[var(--bg-surface-hover)] transition-colors">
                         <td className="py-3.5 px-4 font-bold text-[var(--text-main)]">
                           <div className="flex items-center gap-3">
-                            <img src={rec.employeeAvatar} alt={rec.employeeName} className="w-8 h-8 rounded-lg object-cover border border-[#5A0718]/20" />
+                            <img src={rec.employeeAvatar} alt={rec.employeeName} className="w-8 h-8 rounded-lg object-cover border border-[#008B8B]/20" />
                             <div>
                               <div className="text-xs font-bold text-[var(--text-main)]">{rec.employeeName}</div>
                               <div className="text-[10px] text-[var(--text-muted)]">{rec.employeeRole}</div>
@@ -163,7 +163,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
                         <td className="py-3.5 px-4">
                           <div className="font-semibold text-[var(--text-main)]">{rec.projectName}</div>
                           <div className="text-[10px] text-[var(--text-muted)] flex items-center gap-1 font-mono mt-0.5">
-                            <MapPin className="w-3 h-3 text-[#5A0718] dark:text-[#F3EEE4]" />
+                            <MapPin className="w-3 h-3 text-[#008B8B] dark:text-[#F3EEE4]" />
                             <span>{rec.location}</span>
                           </div>
                         </td>
@@ -220,7 +220,7 @@ export const AttendancePage: React.FC<AttendancePageProps> = ({ onNavigate, onSh
       ) : (
         /* Office Attendance Tab Mock View */
         <div className="p-8 bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] text-center space-y-3">
-          <Building2 className="w-12 h-12 text-[#5A0718] dark:text-[#F3EEE4] mx-auto opacity-70" />
+          <Building2 className="w-12 h-12 text-[#008B8B] dark:text-[#F3EEE4] mx-auto opacity-70" />
           <h3 className="text-base font-bold text-[var(--text-main)]">سجل حضور المقر الرئيسي والقطاع الإداري</h3>
           <p className="text-xs text-[var(--text-muted)] max-w-md mx-auto leading-relaxed">
             حضور المهندسين والمصممين بمقر الشركة الرئيسي بالمعادي. البصمة الجغرافية الرئيسية موقعية بالمشاريع في Sprint 2.

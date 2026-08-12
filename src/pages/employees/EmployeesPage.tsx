@@ -66,8 +66,8 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <Users className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <Users className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>فريق العمل والكوادر الموقعية ({employees.length})</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -80,7 +80,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
             setEmployeeToEdit(null);
             setIsFormModalOpen(true);
           }}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4" />
           <span>تسجيل كادر فني جديد</span>
@@ -95,7 +95,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
             placeholder="ابحث باسم الفني، الهاتف، أو التخصص..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
           />
           <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
@@ -105,7 +105,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
           <select
             value={filterWorkerType}
             onChange={(e) => setFilterWorkerType(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع الفئات</option>
             <option value="Site Engineer">مهندسين موقع</option>
@@ -132,14 +132,14 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
           {filteredEmployees.map((emp) => (
             <div
               key={emp.id}
-              className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/40 shadow-xs transition-all flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/40 shadow-xs transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-start gap-3 mb-3">
                   <img
                     src={emp.avatar}
                     alt={emp.name}
-                    className="w-12 h-12 rounded-xl object-cover border border-[#5A0718]/30 shrink-0"
+                    className="w-12 h-12 rounded-xl object-cover border border-[#008B8B]/30 shrink-0"
                   />
                   <div>
                     <h3 className="text-sm font-bold text-[var(--text-main)]">
@@ -148,7 +148,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
                     <p className="text-xs text-[var(--text-muted)] font-semibold mt-0.5">
                       {emp.roleAr}
                     </p>
-                    <span className="inline-block text-[10px] font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 px-2 py-0.5 rounded mt-1">
+                    <span className="inline-block text-[10px] font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 px-2 py-0.5 rounded mt-1">
                       {emp.workerTypeAr}
                     </span>
                   </div>
@@ -156,7 +156,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
 
                 <div className="space-y-1.5 text-xs text-[var(--text-muted)] my-3 font-mono">
                   <div className="flex items-center gap-2">
-                    <Phone className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                    <Phone className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                     <span>{emp.phone}</span>
                   </div>
                 </div>
@@ -179,7 +179,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
 
                   {emp.currentProjectName && (
                     <div className="text-[11px] text-[var(--text-main)] flex items-center gap-1 truncate pt-1 border-t border-[var(--border-subtle)]">
-                      <Building2 className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4] shrink-0" />
+                      <Building2 className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4] shrink-0" />
                       <span className="truncate">{emp.currentProjectName}</span>
                     </div>
                   )}
@@ -208,7 +208,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onNavigate, onShow
                       setEmployeeToEdit(emp);
                       setIsFormModalOpen(true);
                     }}
-                    className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#5A0718] hover:bg-[var(--bg-surface-hover)]"
+                    className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#008B8B] hover:bg-[var(--bg-surface-hover)]"
                     title="تعديل"
                   >
                     <Edit2 className="w-4 h-4" />

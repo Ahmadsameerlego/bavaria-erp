@@ -43,7 +43,7 @@ export const NewClientModal: React.FC<NewClientModalProps> = ({ isOpen, onClose,
             placeholder="مثال: مجموعة الفن المعماري"
             value={formData.name}
             onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -55,7 +55,7 @@ export const NewClientModal: React.FC<NewClientModalProps> = ({ isOpen, onClose,
             <select
               value={formData.type}
               onChange={(e) => setFormData({ ...formData, type: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="VIP Corporate">شركات كبرى VIP</option>
               <option value="Private Resident">عميل سكني خاص</option>
@@ -71,7 +71,7 @@ export const NewClientModal: React.FC<NewClientModalProps> = ({ isOpen, onClose,
               placeholder="+966 50 000 0000"
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -85,7 +85,7 @@ export const NewClientModal: React.FC<NewClientModalProps> = ({ isOpen, onClose,
             placeholder="client@company.com"
             value={formData.email}
             onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -99,7 +99,7 @@ export const NewClientModal: React.FC<NewClientModalProps> = ({ isOpen, onClose,
           </button>
           <button
             type="submit"
-            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm"
+            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm"
           >
             {t('save')}
           </button>

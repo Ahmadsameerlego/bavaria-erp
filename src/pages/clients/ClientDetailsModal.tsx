@@ -39,11 +39,11 @@ export const ClientDetailsModal: React.FC<ClientDetailsModalProps> = ({
     >
       <div className="space-y-6">
         {/* Client Header Info Box */}
-        <div className="p-4 rounded-xl bg-[#5A0718]/5 dark:bg-white/5 border border-[#5A0718]/15 flex items-start gap-4">
+        <div className="p-4 rounded-xl bg-[#008B8B]/5 dark:bg-white/5 border border-[#008B8B]/15 flex items-start gap-4">
           <img
             src={client.avatar}
             alt={client.name}
-            className="w-16 h-16 rounded-xl object-cover border-2 border-[#5A0718]"
+            className="w-16 h-16 rounded-xl object-cover border-2 border-[#008B8B]"
           />
           <div className="flex-1 min-w-0">
             <div className="flex items-center justify-between">
@@ -55,7 +55,7 @@ export const ClientDetailsModal: React.FC<ClientDetailsModalProps> = ({
                   onClose();
                   onOpenPortal(client);
                 }}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-colors cursor-pointer"
               >
                 <Eye className="w-3.5 h-3.5" />
                 <span>View as Client</span>
@@ -70,16 +70,16 @@ export const ClientDetailsModal: React.FC<ClientDetailsModalProps> = ({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-3 text-xs text-[var(--text-muted)]">
               <div className="flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                <Phone className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                 <span className="font-mono">{client.phone}</span>
               </div>
               <div className="flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                <Mail className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                 <span className="font-mono truncate">{client.email}</span>
               </div>
               {client.address && (
                 <div className="flex items-center gap-2 sm:col-span-2">
-                  <MapPin className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4] shrink-0" />
+                  <MapPin className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4] shrink-0" />
                   <span className="truncate">{client.address}</span>
                 </div>
               )}
@@ -99,7 +99,7 @@ export const ClientDetailsModal: React.FC<ClientDetailsModalProps> = ({
         <div>
           <div className="flex items-center justify-between mb-3">
             <h4 className="text-xs font-bold text-[var(--text-main)] flex items-center gap-2">
-              <Building2 className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+              <Building2 className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
               <span>مشاريع العميل المرتبطة ({clientProjects.length})</span>
             </h4>
           </div>
@@ -117,7 +117,7 @@ export const ClientDetailsModal: React.FC<ClientDetailsModalProps> = ({
                     onClose();
                     onNavigate(`/projects?id=${prj.id}` as RoutePath);
                   }}
-                  className="p-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/40 transition-all cursor-pointer flex items-center justify-between gap-4"
+                  className="p-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/40 transition-all cursor-pointer flex items-center justify-between gap-4"
                 >
                   <div>
                     <div className="flex items-center gap-2">
@@ -131,7 +131,7 @@ export const ClientDetailsModal: React.FC<ClientDetailsModalProps> = ({
                     <div className="flex items-center gap-3 text-[11px] text-[var(--text-muted)] mt-1">
                       <span>الميزانية: <strong className="font-mono text-[var(--text-main)]">{prj.contractValue.toLocaleString()} ج.م</strong></span>
                       <span>•</span>
-                      <span>نسبة الإنجاز: <strong className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{prj.progress}%</strong></span>
+                      <span>نسبة الإنجاز: <strong className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{prj.progress}%</strong></span>
                     </div>
                   </div>
 

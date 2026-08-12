@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Background Circle Outer Ring -->
+  <circle cx="250" cy="250" r="235" fill="none" stroke="#008B8B" stroke-width="6" />
+
+  <!-- Logo Mark (B Monogram) -->
+  <g transform="translate(250, 185)" text-anchor="middle">
+    <!-- Vertical Parallel Teal Lines (Left Bar of B) -->
+    <!-- Line 1 -->
+    <rect x="-65" y="-95" width="8" height="150" rx="4" fill="#008B8B" />
+    <!-- Line 2 -->
+    <rect x="-45" y="-95" width="8" height="150" rx="4" fill="#008B8B" />
+    <!-- Line 3 -->
+    <rect x="-25" y="-95" width="8" height="150" rx="4" fill="#008B8B" />
+
+    <!-- 3 Bottom Figures / Dots -->
+    <!-- Figure 1 -->
+    <circle cx="-61" cy="67" r="6" fill="#008B8B" />
+    <path d="M-66 76 C-66 73, -56 73, -56 76 L-58 83 L-64 83 Z" fill="#008B8B" />
+    
+    <!-- Figure 2 -->
+    <circle cx="-41" cy="67" r="7.5" fill="#008B8B" />
+    <path d="M-47 77 C-47 73, -35 73, -35 77 L-38 85 L-44 85 Z" fill="#008B8B" />
+
+    <!-- Figure 3 -->
+    <circle cx="-21" cy="67" r="9" fill="#008B8B" />
+    <path d="M-28 78 C-28 73, -14 73, -14 78 L-17 87 L-25 87 Z" fill="#008B8B" />
+
+    <!-- Top Loop (Teal & Dark Charcoal Arch with Keyhole) -->
+    <!-- Outer Teal Arch Top -->
+    <path d="M -25 -95 L 15 -95 C 55 -95, 70 -70, 70 -45 C 70 -20, 55 5, 15 5 L -10 5 L -10 -10 L 15 -10 C 40 -10, 52 -25, 52 -45 C 52 -65, 40 -80, 15 -80 L -25 -80 Z" fill="#008B8B" />
+
+    <!-- Inner Dark Arch with Keyhole -->
+    <path d="M -10 -70 L 15 -70 C 32 -70, 40 -60, 40 -45 C 40 -30, 32 -20, 15 -20 L -10 -20 Z" fill="#111827" />
+
+    <!-- Keyhole / Pinhole Notch cutout inside top arch -->
+    <circle cx="15" cy="-45" r="7" fill="#008B8B" />
+    <polygon points="12,-45 18,-45 22,-37 8,-37" fill="#008B8B" />
+    
+    <!-- Bottom Bold Loop (Dark Charcoal/Black Sweeping B-curve) -->
+    <path d="M -25 15 L 10 15 C 60 15, 80 40, 75 75 C 70 105, 40 120, -10 120 C -35 120, -50 115, -65 105 C -67 103, -65 97, -60 97 C -45 105, -30 106, -10 106 C 25 106, 56 95, 58 72 C 60 48, 42 30, 10 30 L -25 30 Z" fill="#111827" />
+  </g>
+
+  <!-- Typography BAVARIA -->
+  <g transform="translate(250, 375)">
+    <text text-anchor="middle" fill="#008B8B" font-family="'Plus Jakarta Sans', 'Cairo', sans-serif" font-weight="700" font-size="52" letter-spacing="18">BAVARIA</text>
+    <!-- Geometric Apex Dots inside A's -->
+    <circle cx="-103" cy="-14" r="3.5" fill="#008B8B" />
+    <circle cx="43" cy="-14" r="3.5" fill="#008B8B" />
+  </g>
+
+  <!-- Typography Subtitle: INNOVATIONS DESIGNS . BID -->
+  <g transform="translate(250, 415)">
+    <text text-anchor="middle" fill="#111827" font-family="'Plus Jakarta Sans', 'Cairo', sans-serif" font-weight="600" font-size="20" letter-spacing="4">INNOVATIONS DESIGNS . BID</text>
+  </g>
+</svg>

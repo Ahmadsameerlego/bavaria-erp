@@ -33,7 +33,7 @@ export const App: React.FC = () => {
       const cleanPath = hash.split('?')[0] as RoutePath;
       return cleanPath;
     }
-    return (localStorage.getItem('luxnest_auth') === 'true' || localStorage.getItem('lumiere_auth') === 'true')
+    return (localStorage.getItem('bavaria_auth') === 'true' || localStorage.getItem('lumiere_auth') === 'true')
       ? '/dashboard'
       : '/login';
   });

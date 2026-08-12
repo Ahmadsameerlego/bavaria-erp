@@ -2,32 +2,39 @@
 
 @layer base {
   :root {
-    --color-burgundy: #5A0718;
-    --color-burgundy-light: #72091F;
-    --color-burgundy-dark: #3E0410;
-    --color-burgundy-subtle: rgba(90, 7, 24, 0.06);
-    --color-burgundy-border: rgba(90, 7, 24, 0.15);
+    --color-bavaria-teal: #008B8B;
+    --color-bavaria-teal-light: #14B8A6;
+    --color-bavaria-teal-dark: #0F766E;
+    --color-bavaria-teal-subtle: rgba(0, 139, 139, 0.08);
+    --color-bavaria-teal-border: rgba(0, 139, 139, 0.2);
+
+    /* Legacy alias bindings for component compatibility */
+    --color-burgundy: #008B8B;
+    --color-burgundy-light: #14B8A6;
+    --color-burgundy-dark: #0F766E;
+    --color-burgundy-subtle: rgba(0, 139, 139, 0.08);
+    --color-burgundy-border: rgba(0, 139, 139, 0.2);
     
-    --color-ivory: #F3EEE4;
-    --color-ivory-light: #FAF7F2;
-    --color-ivory-dark: #E6DDD0;
+    --color-ivory: #F8FAFC;
+    --color-ivory-light: #FFFFFF;
+    --color-ivory-dark: #E2E8F0;
     
-    --bg-base: #FAF8F5;
+    --bg-base: #F8FAFC;
     --bg-surface: #FFFFFF;
-    --bg-surface-hover: #F6F2EB;
+    --bg-surface-hover: #F1F5F9;
     --bg-card: #FFFFFF;
-    --bg-sidebar: #5A0718;
+    --bg-sidebar: #0F172A;
     
-    --text-main: #2A171C;
-    --text-muted: #7A696D;
-    --text-on-burgundy: #F3EEE4;
-    --text-on-burgundy-muted: rgba(243, 238, 228, 0.7);
+    --text-main: #0F172A;
+    --text-muted: #64748B;
+    --text-on-burgundy: #F8FAFC;
+    --text-on-burgundy-muted: rgba(248, 250, 252, 0.7);
 
-    --border-subtle: #EBE4D8;
-    --border-strong: #D9CFC1;
+    --border-subtle: #E2E8F0;
+    --border-strong: #CBD5E1;
 
-    --gold-accent: #C59B27;
-    --gold-subtle: rgba(197, 155, 39, 0.12);
+    --gold-accent: #008B8B;
+    --gold-subtle: rgba(0, 139, 139, 0.12);
 
     --radius-sm: 4px;
     --radius-md: 8px;
@@ -39,20 +46,20 @@
   }
 
   .dark {
-    --bg-base: #11080A;
-    --bg-surface: #1B1013;
-    --bg-surface-hover: #26171C;
-    --bg-card: #1B1013;
-    --bg-sidebar: #160A0D;
+    --bg-base: #0B0F19;
+    --bg-surface: #0F172A;
+    --bg-surface-hover: #1E293B;
+    --bg-card: #0F172A;
+    --bg-sidebar: #070A12;
 
-    --text-main: #F3EEE4;
-    --text-muted: #A8999C;
+    --text-main: #F8FAFC;
+    --text-muted: #94A3B8;
 
-    --border-subtle: #2C1A20;
-    --border-strong: #3F262F;
+    --border-subtle: #1E293B;
+    --border-strong: #334155;
 
-    --color-burgundy-subtle: rgba(243, 238, 228, 0.05);
-    --color-burgundy-border: rgba(243, 238, 228, 0.15);
+    --color-burgundy-subtle: rgba(20, 184, 166, 0.08);
+    --color-burgundy-border: rgba(20, 184, 166, 0.25);
   }
 }
 
@@ -79,16 +86,16 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(90, 7, 24, 0.2);
+  background: rgba(0, 139, 139, 0.25);
   border-radius: 9999px;
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: rgba(243, 238, 228, 0.2);
+  background: rgba(20, 184, 166, 0.25);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #5A0718;
+  background: #008B8B;
 }
 
 /* Glassmorphism accent (ultra subtle) */
@@ -99,21 +106,21 @@ body {
 }
 
 .dark .architectural-glass {
-  background: rgba(27, 16, 19, 0.85);
+  background: rgba(15, 23, 42, 0.85);
 }
 
 /* Fine grid pattern for architectural background */
 .bg-grid-pattern {
   background-size: 32px 32px;
   background-image: 
-    linear-gradient(to right, rgba(90, 7, 24, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(90, 7, 24, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(0, 139, 139, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 139, 139, 0.04) 1px, transparent 1px);
 }
 
 .dark .bg-grid-pattern {
   background-image: 
-    linear-gradient(to right, rgba(243, 238, 228, 0.03) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(243, 238, 228, 0.03) 1px, transparent 1px);
+    linear-gradient(to right, rgba(20, 184, 166, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 184, 166, 0.04) 1px, transparent 1px);
 }
 
 /* Animations */

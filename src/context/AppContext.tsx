@@ -192,94 +192,94 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [clients, setClients] = useState<Client[]>(() => {
-    const saved = localStorage.getItem('luxnest_clients');
+    const saved = localStorage.getItem('bavaria_clients');
     return saved ? JSON.parse(saved) : INITIAL_CLIENTS;
   });
 
   const [projects, setProjects] = useState<Project[]>(() => {
-    const saved = localStorage.getItem('luxnest_projects');
+    const saved = localStorage.getItem('bavaria_projects');
     return saved ? JSON.parse(saved) : INITIAL_PROJECTS;
   });
 
   const [stages, setStages] = useState<ProjectStage[]>(() => {
-    const saved = localStorage.getItem('luxnest_stages');
+    const saved = localStorage.getItem('bavaria_stages');
     return saved ? JSON.parse(saved) : INITIAL_STAGES;
   });
 
   const [designTasks, setDesignTasks] = useState<DesignTask[]>(() => {
-    const saved = localStorage.getItem('luxnest_design_tasks');
+    const saved = localStorage.getItem('bavaria_design_tasks');
     return saved ? JSON.parse(saved) : INITIAL_DESIGN_TASKS;
   });
 
   const [designFiles, setDesignFiles] = useState<DesignFile[]>(() => {
-    const saved = localStorage.getItem('luxnest_design_files');
+    const saved = localStorage.getItem('bavaria_design_files');
     return saved ? JSON.parse(saved) : INITIAL_DESIGN_FILES;
   });
 
   const [employees, setEmployees] = useState<Employee[]>(() => {
-    const saved = localStorage.getItem('luxnest_employees');
+    const saved = localStorage.getItem('bavaria_employees');
     return saved ? JSON.parse(saved) : INITIAL_EMPLOYEES;
   });
 
   const [attendance, setAttendance] = useState<AttendanceRecord[]>(() => {
-    const saved = localStorage.getItem('luxnest_attendance');
+    const saved = localStorage.getItem('bavaria_attendance');
     return saved ? JSON.parse(saved) : INITIAL_ATTENDANCE;
   });
 
   const [siteUpdates, setSiteUpdates] = useState<SiteUpdate[]>(() => {
-    const saved = localStorage.getItem('luxnest_site_updates');
+    const saved = localStorage.getItem('bavaria_site_updates');
     return saved ? JSON.parse(saved) : INITIAL_SITE_UPDATES;
   });
 
   const [workActivities, setWorkActivities] = useState<WorkActivity[]>(() => {
-    const saved = localStorage.getItem('luxnest_work_activities');
+    const saved = localStorage.getItem('bavaria_work_activities');
     return saved ? JSON.parse(saved) : INITIAL_WORK_ACTIVITIES;
   });
 
   const [sitePhotos, setSitePhotos] = useState<SitePhoto[]>(() => {
-    const saved = localStorage.getItem('luxnest_site_photos');
+    const saved = localStorage.getItem('bavaria_site_photos');
     return saved ? JSON.parse(saved) : INITIAL_SITE_PHOTOS;
   });
 
   const [projectIssues, setProjectIssues] = useState<ProjectIssue[]>(() => {
-    const saved = localStorage.getItem('luxnest_project_issues');
+    const saved = localStorage.getItem('bavaria_project_issues');
     return saved ? JSON.parse(saved) : INITIAL_PROJECT_ISSUES;
   });
 
   // SPRINT 3 STATE
   const [suppliers, setSuppliers] = useState<Supplier[]>(() => {
-    const saved = localStorage.getItem('luxnest_suppliers');
+    const saved = localStorage.getItem('bavaria_suppliers');
     return saved ? JSON.parse(saved) : INITIAL_SUPPLIERS;
   });
 
   const [purchaseRequests, setPurchaseRequests] = useState<PurchaseRequest[]>(() => {
-    const saved = localStorage.getItem('luxnest_purchase_requests');
+    const saved = localStorage.getItem('bavaria_purchase_requests');
     return saved ? JSON.parse(saved) : INITIAL_PURCHASE_REQUESTS;
   });
 
   const [purchases, setPurchases] = useState<Purchase[]>(() => {
-    const saved = localStorage.getItem('luxnest_purchases');
+    const saved = localStorage.getItem('bavaria_purchases');
     return saved ? JSON.parse(saved) : INITIAL_PURCHASES;
   });
 
   const [expenseRequests, setExpenseRequests] = useState<ExpenseRequest[]>(() => {
-    const saved = localStorage.getItem('luxnest_expense_requests');
+    const saved = localStorage.getItem('bavaria_expense_requests');
     return saved ? JSON.parse(saved) : INITIAL_EXPENSE_REQUESTS;
   });
 
   const [paymentRecords, setPaymentRecords] = useState<PaymentRecord[]>(() => {
-    const saved = localStorage.getItem('luxnest_payment_records');
+    const saved = localStorage.getItem('bavaria_payment_records');
     return saved ? JSON.parse(saved) : INITIAL_PAYMENT_RECORDS;
   });
 
   // SPRINT 4 STATE
   const [certificates, setCertificates] = useState<ClientCertificate[]>(() => {
-    const saved = localStorage.getItem('luxnest_certificates');
+    const saved = localStorage.getItem('bavaria_certificates');
     return saved ? JSON.parse(saved) : INITIAL_CERTIFICATES;
   });
 
   const [contractorPayments, setContractorPayments] = useState<ContractorPayment[]>(() => {
-    const saved = localStorage.getItem('luxnest_contractor_payments');
+    const saved = localStorage.getItem('bavaria_contractor_payments');
     return saved ? JSON.parse(saved) : INITIAL_CONTRACTOR_PAYMENTS;
   });
 
@@ -287,75 +287,75 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   // Sync to localStorage
   useEffect(() => {
-    localStorage.setItem('luxnest_clients', JSON.stringify(clients));
+    localStorage.setItem('bavaria_clients', JSON.stringify(clients));
   }, [clients]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_projects', JSON.stringify(projects));
+    localStorage.setItem('bavaria_projects', JSON.stringify(projects));
   }, [projects]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_stages', JSON.stringify(stages));
+    localStorage.setItem('bavaria_stages', JSON.stringify(stages));
   }, [stages]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_design_tasks', JSON.stringify(designTasks));
+    localStorage.setItem('bavaria_design_tasks', JSON.stringify(designTasks));
   }, [designTasks]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_design_files', JSON.stringify(designFiles));
+    localStorage.setItem('bavaria_design_files', JSON.stringify(designFiles));
   }, [designFiles]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_employees', JSON.stringify(employees));
+    localStorage.setItem('bavaria_employees', JSON.stringify(employees));
   }, [employees]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_attendance', JSON.stringify(attendance));
+    localStorage.setItem('bavaria_attendance', JSON.stringify(attendance));
   }, [attendance]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_site_updates', JSON.stringify(siteUpdates));
+    localStorage.setItem('bavaria_site_updates', JSON.stringify(siteUpdates));
   }, [siteUpdates]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_work_activities', JSON.stringify(workActivities));
+    localStorage.setItem('bavaria_work_activities', JSON.stringify(workActivities));
   }, [workActivities]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_site_photos', JSON.stringify(sitePhotos));
+    localStorage.setItem('bavaria_site_photos', JSON.stringify(sitePhotos));
   }, [sitePhotos]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_project_issues', JSON.stringify(projectIssues));
+    localStorage.setItem('bavaria_project_issues', JSON.stringify(projectIssues));
   }, [projectIssues]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_suppliers', JSON.stringify(suppliers));
+    localStorage.setItem('bavaria_suppliers', JSON.stringify(suppliers));
   }, [suppliers]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_purchase_requests', JSON.stringify(purchaseRequests));
+    localStorage.setItem('bavaria_purchase_requests', JSON.stringify(purchaseRequests));
   }, [purchaseRequests]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_purchases', JSON.stringify(purchases));
+    localStorage.setItem('bavaria_purchases', JSON.stringify(purchases));
   }, [purchases]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_expense_requests', JSON.stringify(expenseRequests));
+    localStorage.setItem('bavaria_expense_requests', JSON.stringify(expenseRequests));
   }, [expenseRequests]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_payment_records', JSON.stringify(paymentRecords));
+    localStorage.setItem('bavaria_payment_records', JSON.stringify(paymentRecords));
   }, [paymentRecords]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_certificates', JSON.stringify(certificates));
+    localStorage.setItem('bavaria_certificates', JSON.stringify(certificates));
   }, [certificates]);
 
   useEffect(() => {
-    localStorage.setItem('luxnest_contractor_payments', JSON.stringify(contractorPayments));
+    localStorage.setItem('bavaria_contractor_payments', JSON.stringify(contractorPayments));
   }, [contractorPayments]);
 
   // Recalculate Project Progress based on stages

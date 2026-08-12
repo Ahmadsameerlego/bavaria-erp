@@ -330,7 +330,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3">
         <button
           onClick={() => onNavigate('/projects')}
-          className="inline-flex items-center gap-2 text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] hover:underline cursor-pointer"
+          className="inline-flex items-center gap-2 text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] hover:underline cursor-pointer"
         >
           <ArrowIcon className="w-4 h-4" />
           <span>العودة لقائمة المشاريع والمعارض</span>
@@ -339,7 +339,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
         {onOpenPortalWithClient && (
           <button
             onClick={() => onOpenPortalWithClient(project.clientId)}
-            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 hover:bg-[#5A0718]/20 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 hover:bg-[#008B8B]/20 transition-all cursor-pointer"
           >
             <Sparkles className="w-3.5 h-3.5" />
             <span>معاينة منظور العميل (Client Portal View)</span>
@@ -358,12 +358,12 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <span className="text-xs text-[var(--text-muted)] font-semibold">{project.categoryAr}</span>
             </div>
 
-            <h1 className="text-2xl sm:text-3xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight">
+            <h1 className="text-2xl sm:text-3xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight">
               {language === 'ar' ? project.name : project.nameEn}
             </h1>
 
             <p className="text-xs sm:text-sm text-[var(--text-muted)] flex items-center gap-2 pt-1">
-              <UserCheck className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+              <UserCheck className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
               <span>العميل: <strong className="text-[var(--text-main)]">{language === 'ar' ? project.clientName : project.clientNameEn}</strong></span>
               <span className="font-mono text-xs text-[var(--text-muted)]">({project.location})</span>
             </p>
@@ -384,7 +384,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 onClick={() => setIsEditProjectOpen(true)}
                 className="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-[var(--border-strong)] text-xs font-semibold text-[var(--text-main)] hover:bg-[var(--bg-surface-hover)] transition-colors cursor-pointer"
               >
-                <Edit2 className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                <Edit2 className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                 <span>تعديل السجل</span>
               </button>
             </div>
@@ -393,11 +393,11 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             <div className="w-full sm:w-64 p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
               <div className="flex items-center justify-between text-xs font-bold text-[var(--text-main)] mb-1.5">
                 <span>نسبة الإنجاز المحسوبة:</span>
-                <span className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{project.progress}%</span>
+                <span className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{project.progress}%</span>
               </div>
               <div className="w-full bg-black/10 dark:bg-white/10 h-2 rounded-full overflow-hidden">
                 <div
-                  className="bg-[#5A0718] dark:bg-[#F3EEE4] h-full rounded-full transition-all duration-700"
+                  className="bg-[#008B8B] dark:bg-[#F3EEE4] h-full rounded-full transition-all duration-700"
                   style={{ width: `${project.progress}%` }}
                 />
               </div>
@@ -432,7 +432,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('overview')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'overview'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -444,7 +444,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('stages')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'stages'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -456,7 +456,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('workforce')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'workforce'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -468,7 +468,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('attendance')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'attendance'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -480,7 +480,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('site_updates')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'site_updates'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -492,7 +492,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('photos')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'photos'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -504,7 +504,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('issues')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'issues'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -516,7 +516,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('design')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'design'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -528,7 +528,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
           onClick={() => setActiveTab('files')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'files'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -550,10 +550,10 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-strong)] p-6 shadow-md space-y-4">
                   <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
                     <div className="flex items-center gap-2">
-                      <PieChart className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                      <PieChart className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
                       <h3 className="text-sm font-bold text-[var(--text-main)]">الملخص المالي والتحصيلات للمشروع (Financial & Collection Summary)</h3>
                     </div>
-                    <span className="text-xs font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 px-2.5 py-1 rounded-full">
+                    <span className="text-xs font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 px-2.5 py-1 rounded-full">
                       {fin.budgetUsedPercent}% الميزانية المستهلكة
                     </span>
                   </div>
@@ -581,18 +581,18 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
 
                     <div className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)]">
                       <div className="text-[10px] font-semibold text-[var(--text-muted)] mb-1">الالتزامات (Committed)</div>
-                      <div className="font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">{fin.committedCost.toLocaleString()} ج.م</div>
+                      <div className="font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">{fin.committedCost.toLocaleString()} ج.م</div>
                     </div>
                   </div>
 
                   <div className="w-full bg-black/10 dark:bg-white/10 h-2 rounded-full overflow-hidden">
-                    <div className="bg-[#5A0718] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${fin.budgetUsedPercent}%` }} />
+                    <div className="bg-[#008B8B] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${fin.budgetUsedPercent}%` }} />
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
                     <button
                       onClick={() => onNavigate(`/certificates?projectId=${project.id}` as RoutePath)}
-                      className="py-2.5 px-3 rounded-xl text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] transition-all text-center cursor-pointer flex items-center justify-center gap-2 shadow-xs"
+                      className="py-2.5 px-3 rounded-xl text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] transition-all text-center cursor-pointer flex items-center justify-center gap-2 shadow-xs"
                     >
                       <span>[عرض التحصيلات ومستخلصات العميل ←]</span>
                       <ExternalLink className="w-3.5 h-3.5" />
@@ -620,12 +620,12 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-6 shadow-xs space-y-4">
               <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
                 <div className="flex items-center gap-2">
-                  <ClipboardList className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+                  <ClipboardList className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
                   <h3 className="text-sm font-bold text-[var(--text-main)]">آخر تقرير موقعي يومي (Latest Daily Site Update)</h3>
                 </div>
                 <button
                   onClick={() => setActiveTab('site_updates')}
-                  className="text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] hover:underline"
+                  className="text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] hover:underline"
                 >
                   جميع التقارير
                 </button>
@@ -645,7 +645,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
 
                   <div className="pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between text-xs">
                     <span className="text-[var(--text-muted)]">إنجاز الأعمال المعلن اليوم:</span>
-                    <span className="font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">{latestSiteUpdate.progress}%</span>
+                    <span className="font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">{latestSiteUpdate.progress}%</span>
                   </div>
                 </div>
               ) : (
@@ -659,7 +659,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 <h3 className="text-sm font-bold text-[var(--text-main)]">المراحل التنفيذية ونسب الإنجاز</h3>
                 <button
                   onClick={() => setActiveTab('stages')}
-                  className="text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] hover:underline"
+                  className="text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] hover:underline"
                 >
                   إدارة المراحل
                 </button>
@@ -680,10 +680,10 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                           {language === 'ar' ? stg.statusAr : stg.status}
                         </span>
                       </div>
-                      <span className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{stg.progress}%</span>
+                      <span className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{stg.progress}%</span>
                     </div>
                     <div className="w-full bg-black/10 dark:bg-white/10 h-1.5 rounded-full overflow-hidden mt-2">
-                      <div className="bg-[#5A0718] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${stg.progress}%` }} />
+                      <div className="bg-[#008B8B] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${stg.progress}%` }} />
                     </div>
                   </div>
                 ))}
@@ -762,7 +762,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
 
               <button
                 onClick={() => setActiveTab('issues')}
-                className="w-full py-2 text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 hover:bg-[#5A0718]/20 rounded-xl transition-colors text-center cursor-pointer"
+                className="w-full py-2 text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 hover:bg-[#008B8B]/20 rounded-xl transition-colors text-center cursor-pointer"
               >
                 إدارة كافة المشاكل والعوائق →
               </button>
@@ -772,12 +772,12 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-6 shadow-xs space-y-4">
               <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
                 <div className="flex items-center gap-2">
-                  <Camera className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+                  <Camera className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
                   <h3 className="text-sm font-bold text-[var(--text-main)]">معرض التوثيق الموقعي</h3>
                 </div>
                 <button
                   onClick={() => setActiveTab('photos')}
-                  className="text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] hover:underline"
+                  className="text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] hover:underline"
                 >
                   الكل ({projectSitePhotos.length})
                 </button>
@@ -816,7 +816,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 setStageForm({ name: '', nameEn: '', status: 'In Progress', statusAr: 'قيد التنفيذ', progress: 50, startDate: '', expectedEndDate: '' });
                 setIsAddStageOpen(true);
               }}
-              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>إضافة مرحلة تنفيذية</span>
@@ -855,7 +855,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                           expectedEndDate: stg.expectedEndDate
                         });
                       }}
-                      className="p-1.5 text-[var(--text-muted)] hover:text-[#5A0718]"
+                      className="p-1.5 text-[var(--text-muted)] hover:text-[#008B8B]"
                     >
                       <Edit2 className="w-4 h-4" />
                     </button>
@@ -868,7 +868,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 <div className="space-y-1">
                   <div className="flex items-center justify-between text-xs font-bold">
                     <span className="text-[var(--text-muted)]">نسبة الإنجاز:</span>
-                    <span className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{stg.progress}%</span>
+                    <span className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{stg.progress}%</span>
                   </div>
                   <input
                     type="range"
@@ -879,7 +879,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                       const newProg = Number(e.target.value);
                       updateStage({ ...stg, progress: newProg });
                     }}
-                    className="w-full accent-[#5A0718] cursor-pointer"
+                    className="w-full accent-[#008B8B] cursor-pointer"
                   />
                 </div>
               </div>
@@ -910,7 +910,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
 
               <button
                 onClick={() => setIsAssignWorkerModalOpen(true)}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all cursor-pointer"
               >
                 <UserPlus className="w-4 h-4" />
                 <span>إسناد عامل جديد للمشروع</span>
@@ -923,7 +923,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <p className="text-xs text-[var(--text-muted)]">لا يوجد عمال أو فنيين مسندين لهذا المشروع حالياً.</p>
               <button
                 onClick={() => setIsAssignWorkerModalOpen(true)}
-                className="mt-3 px-4 py-2 rounded-lg text-xs font-bold text-white bg-[#5A0718]"
+                className="mt-3 px-4 py-2 rounded-lg text-xs font-bold text-white bg-[#008B8B]"
               >
                 إسناد كادر من القائمة العامة
               </button>
@@ -934,11 +934,11 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 <div key={emp.id} className="p-4 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col justify-between">
                   <div>
                     <div className="flex items-start gap-3 mb-3">
-                      <img src={emp.avatar} alt={emp.name} className="w-12 h-12 rounded-xl object-cover border border-[#5A0718]/30 shrink-0" />
+                      <img src={emp.avatar} alt={emp.name} className="w-12 h-12 rounded-xl object-cover border border-[#008B8B]/30 shrink-0" />
                       <div>
                         <h4 className="text-sm font-bold text-[var(--text-main)]">{emp.name}</h4>
                         <p className="text-xs text-[var(--text-muted)] font-semibold">{emp.roleAr}</p>
-                        <span className="inline-block text-[10px] font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 px-2 py-0.5 rounded mt-1">
+                        <span className="inline-block text-[10px] font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 px-2 py-0.5 rounded mt-1">
                           {emp.workerTypeAr}
                         </span>
                       </div>
@@ -1067,7 +1067,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 setUpdateToEdit(null);
                 setIsSiteUpdateModalOpen(true);
               }}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>تسجيل تقرير موقعي جديد</span>
@@ -1082,7 +1082,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 <div key={upd.id} className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] space-y-4">
                   <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
                     <div className="flex items-center gap-3">
-                      <img src={upd.engineerAvatar} alt="" className="w-9 h-9 rounded-xl object-cover border border-[#5A0718]/20" />
+                      <img src={upd.engineerAvatar} alt="" className="w-9 h-9 rounded-xl object-cover border border-[#008B8B]/20" />
                       <div>
                         <h4 className="text-xs font-bold text-[var(--text-main)]">{upd.engineerName}</h4>
                         <span className="text-[10px] font-mono text-[var(--text-muted)]">تاريخ التقرير: {upd.date}</span>
@@ -1095,7 +1095,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                           setUpdateToEdit(upd);
                           setIsSiteUpdateModalOpen(true);
                         }}
-                        className="p-1.5 text-[var(--text-muted)] hover:text-[#5A0718]"
+                        className="p-1.5 text-[var(--text-muted)] hover:text-[#008B8B]"
                       >
                         <Edit2 className="w-4 h-4" />
                       </button>
@@ -1115,7 +1115,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                         {activitiesForUpd.map(act => (
                           <div key={act.id} className="flex items-center justify-between text-xs">
                             <span className="font-semibold text-[var(--text-main)]">{act.title} ({act.trade})</span>
-                            <span className="font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">{act.progress}%</span>
+                            <span className="font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">{act.progress}%</span>
                           </div>
                         ))}
                       </div>
@@ -1147,7 +1147,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
 
             <button
               onClick={() => setIsPhotoModalOpen(true)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all cursor-pointer"
             >
               <Camera className="w-4 h-4" />
               <span>إضافة صورة توثيق جديدة</span>
@@ -1190,7 +1190,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 setIssueToEdit(null);
                 setIsIssueModalOpen(true);
               }}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all cursor-pointer"
             >
               <AlertTriangle className="w-4 h-4 text-amber-400" />
               <span>تسجيل ملاحظة / مشكلة جديد</span>
@@ -1231,7 +1231,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                         setIssueToEdit(iss);
                         setIsIssueModalOpen(true);
                       }}
-                      className="p-1.5 text-[var(--text-muted)] hover:text-[#5A0718]"
+                      className="p-1.5 text-[var(--text-muted)] hover:text-[#008B8B]"
                     >
                       <Edit2 className="w-4 h-4" />
                     </button>
@@ -1263,7 +1263,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 setEditingTask(null);
                 setIsAddTaskOpen(true);
               }}
-              className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#5A0718]"
+              className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#008B8B]"
             >
               + إضافة مهمة تصميمية
             </button>
@@ -1287,7 +1287,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             <h3 className="text-sm font-bold text-[var(--text-main)]">الملفات والنسخ المعمارية المعتمدة</h3>
             <button
               onClick={() => setIsAddFileOpen(true)}
-              className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#5A0718]"
+              className="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#008B8B]"
             >
               + رفع ملف / نسخة جديدة
             </button>
@@ -1329,7 +1329,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               placeholder="مثال: 4. أعمال الدهانات والديكورات الجبسية"
               value={stageForm.name}
               onChange={(e) => setStageForm({ ...stageForm, name: e.target.value, nameEn: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -1341,7 +1341,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <select
                 value={stageForm.status}
                 onChange={(e) => setStageForm({ ...stageForm, status: e.target.value as ProjectStage['status'] })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="Not Started">Not Started (لم تبدأ بعد)</option>
                 <option value="In Progress">In Progress (قيد التنفيذ)</option>
@@ -1360,7 +1360,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 max="100"
                 value={stageForm.progress}
                 onChange={(e) => setStageForm({ ...stageForm, progress: Number(e.target.value) })}
-                className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               />
             </div>
           </div>
@@ -1374,7 +1374,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 type="date"
                 value={stageForm.startDate}
                 onChange={(e) => setStageForm({ ...stageForm, startDate: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               />
             </div>
 
@@ -1386,7 +1386,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 type="date"
                 value={stageForm.expectedEndDate}
                 onChange={(e) => setStageForm({ ...stageForm, expectedEndDate: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               />
             </div>
           </div>
@@ -1404,7 +1404,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             </button>
             <button
               type="submit"
-              className="px-5 py-2 text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+              className="px-5 py-2 text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
             >
               {editingStage ? 'تحديث المرحلة' : 'إضافة المرحلة للمشروع'}
             </button>
@@ -1433,7 +1433,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               placeholder="مثال: تصميم مود بورد للمعيشة والمدخل"
               value={taskForm.name}
               onChange={(e) => setTaskForm({ ...taskForm, name: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -1445,7 +1445,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <select
                 value={taskForm.assignedDesignerId}
                 onChange={(e) => setTaskForm({ ...taskForm, assignedDesignerId: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 {designers.map(d => (
                   <option key={d.id} value={d.id}>{d.name} ({d.roleAr})</option>
@@ -1461,7 +1461,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 type="date"
                 value={taskForm.dueDate}
                 onChange={(e) => setTaskForm({ ...taskForm, dueDate: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               />
             </div>
           </div>
@@ -1474,7 +1474,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <select
                 value={taskForm.priority}
                 onChange={(e) => setTaskForm({ ...taskForm, priority: e.target.value as DesignTask['priority'] })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="High">عالية (High)</option>
                 <option value="Medium">متوسطة (Medium)</option>
@@ -1489,7 +1489,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <select
                 value={taskForm.status}
                 onChange={(e) => setTaskForm({ ...taskForm, status: e.target.value as DesignTask['status'] })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="To Do">قيد الانتظار (To Do)</option>
                 <option value="In Progress">قيد التنفيذ (In Progress)</option>
@@ -1509,7 +1509,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               placeholder="تفاصيل واسكوب المهمة التصميمية..."
               value={taskForm.description}
               onChange={(e) => setTaskForm({ ...taskForm, description: e.target.value })}
-              className="w-full p-2.5 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full p-2.5 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -1526,7 +1526,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             </button>
             <button
               type="submit"
-              className="px-5 py-2 text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+              className="px-5 py-2 text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
             >
               {editingTask ? 'تحديث المهمة' : 'إضافة المهمة'}
             </button>
@@ -1549,7 +1549,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             <select
               value={fileForm.taskId}
               onChange={(e) => setFileForm({ ...fileForm, taskId: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="">اختر المهمة التصميمية</option>
               {projectDesignTasks.map(t => (
@@ -1568,7 +1568,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               placeholder="مثال: رندر 3D للمعيشة والمدخل الرئيسي"
               value={fileForm.name}
               onChange={(e) => setFileForm({ ...fileForm, name: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -1582,7 +1582,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                 placeholder="V1, V2..."
                 value={fileForm.version}
                 onChange={(e) => setFileForm({ ...fileForm, version: e.target.value })}
-                className="w-full px-3 py-2 text-xs font-mono bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs font-mono bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               />
             </div>
 
@@ -1593,7 +1593,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               <select
                 value={fileForm.fileType}
                 onChange={(e) => setFileForm({ ...fileForm, fileType: e.target.value as DesignFile['fileType'] })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="3D Render">رندر ثنائي/ثلاثي الأبعاد (3D Render)</option>
                 <option value="CAD Drawing">أوتوكاد ومخططات تفصيلية (CAD)</option>
@@ -1611,7 +1611,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
               type="text"
               value={fileForm.url}
               onChange={(e) => setFileForm({ ...fileForm, url: e.target.value })}
-              className="w-full px-3 py-2 text-xs font-mono bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs font-mono bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -1625,7 +1625,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
             </button>
             <button
               type="submit"
-              className="px-5 py-2 text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+              className="px-5 py-2 text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
             >
               رفع الملف
             </button>
@@ -1690,7 +1690,7 @@ export const ProjectDetailsPage: React.FC<ProjectDetailsPageProps> = ({
                   onShowToast(language === 'ar' ? 'تم إسناد الكادر للمشروع' : 'Worker assigned');
                   setIsAssignWorkerModalOpen(false);
                 }}
-                className="px-3 py-1 rounded text-xs font-bold text-white bg-[#5A0718]"
+                className="px-3 py-1 rounded text-xs font-bold text-white bg-[#008B8B]"
               >
                 إسناد للمشروع
               </button>

@@ -108,7 +108,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
       <button
         type="submit"
         form="client-form-element"
-        className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+        className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
       >
         {t('save')}
       </button>
@@ -138,7 +138,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
                 setFormData({ ...formData, name: e.target.value });
                 if (errors.name) setErrors({});
               }}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
             {errors.name && <p className="text-[11px] text-rose-500 mt-1">{errors.name}</p>}
           </div>
@@ -152,7 +152,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
               placeholder="Eng. Ahmed El-Sherif"
               value={formData.nameEn}
               onChange={(e) => setFormData({ ...formData, nameEn: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -165,7 +165,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
             <select
               value={formData.type}
               onChange={(e) => handleTypeChange(e.target.value as ClientType)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="VIP Corporate">شركات كبرى VIP</option>
               <option value="Private Resident">عميل سكني خاص</option>
@@ -182,7 +182,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
               placeholder="مجموعة الشريف الاستثمارية"
               value={formData.companyName}
               onChange={(e) => setFormData({ ...formData, companyName: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -197,7 +197,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
               placeholder="+20 100 000 0000"
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -210,7 +210,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
               placeholder="client@domain.com"
               value={formData.email}
               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -224,7 +224,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
             placeholder="القاهرة - التجمع الخامس - شارع التسعين"
             value={formData.address}
             onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -237,7 +237,7 @@ export const ClientFormModal: React.FC<ClientFormModalProps> = ({
             placeholder="تفضيلات الطراز المعماري، المواد المفضلة، أو ملاحظات خاصة..."
             value={formData.notes}
             onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
       </form>

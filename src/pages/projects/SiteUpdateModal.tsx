@@ -130,7 +130,7 @@ export const SiteUpdateModal: React.FC<SiteUpdateModalProps> = ({
           <select
             value={formData.engineerId}
             onChange={(e) => setFormData({ ...formData, engineerId: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             {siteEngineers.map(eng => (
               <option key={eng.id} value={eng.id}>{eng.name} ({eng.roleAr})</option>
@@ -148,14 +148,14 @@ export const SiteUpdateModal: React.FC<SiteUpdateModalProps> = ({
             placeholder="مثال: تم الانتهاء من التأسيس الكهربائي بالدور الأرضي ومراجعة عينات الرخام الموردة للموقع..."
             value={formData.summary}
             onChange={(e) => setFormData({ ...formData, summary: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
         <div>
           <div className="flex items-center justify-between text-xs font-bold mb-1">
             <label className="text-[var(--text-muted)]">نسبة إنجاز الأعمال اليومية المعلنة:</label>
-            <span className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{formData.progress}%</span>
+            <span className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{formData.progress}%</span>
           </div>
           <input
             type="range"
@@ -163,7 +163,7 @@ export const SiteUpdateModal: React.FC<SiteUpdateModalProps> = ({
             max="100"
             value={formData.progress}
             onChange={(e) => setFormData({ ...formData, progress: Number(e.target.value) })}
-            className="w-full accent-[#5A0718] cursor-pointer"
+            className="w-full accent-[#008B8B] cursor-pointer"
           />
         </div>
 
@@ -174,7 +174,7 @@ export const SiteUpdateModal: React.FC<SiteUpdateModalProps> = ({
             <button
               type="button"
               onClick={handleAddActivityRow}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-semibold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 hover:bg-[#5A0718]/20"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-semibold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 hover:bg-[#008B8B]/20"
             >
               <Plus className="w-3.5 h-3.5" />
               <span>إضافة نشاط</span>
@@ -250,7 +250,7 @@ export const SiteUpdateModal: React.FC<SiteUpdateModalProps> = ({
             placeholder="ملاحظات المتابعة والتعليمات الفنية للمقاولين..."
             value={formData.notes}
             onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -264,7 +264,7 @@ export const SiteUpdateModal: React.FC<SiteUpdateModalProps> = ({
           </button>
           <button
             type="submit"
-            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
           >
             حفظ التقرير الموقع
           </button>

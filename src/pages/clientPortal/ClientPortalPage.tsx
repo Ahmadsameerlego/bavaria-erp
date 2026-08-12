@@ -76,14 +76,14 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
   return (
     <div className="space-y-6 animate-fade-in pb-12">
       {/* Welcome Banner */}
-      <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#5A0718] via-[#4A0513] to-[#2B020B] text-[#F3EEE4] shadow-xl relative overflow-hidden border border-[#72091F]/30">
+      <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#008B8B] via-[#0F766E] to-[#2B020B] text-[#F3EEE4] shadow-xl relative overflow-hidden border border-[#0F766E]/30">
         <div className="absolute top-0 right-0 w-96 h-96 rounded-full bg-white/5 blur-3xl pointer-events-none" />
         
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold tracking-wide uppercase mb-3 backdrop-blur-xs border border-white/15 text-[#F3EEE4]">
               <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              <span>LUXNEST Client Portal • البوابة المخصصة للمالك</span>
+              <span>BAVARIA Client Portal • البوابة المخصصة للمالك</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-serif font-bold tracking-tight text-[#F3EEE4]">
               مرحباً بك، {user?.name || 'العميل العزيز'}
@@ -113,11 +113,11 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
           </div>
 
           <div className="space-y-2">
-            <div className="text-3xl font-bold font-mono text-[#5A0718] dark:text-[#F3EEE4]">
+            <div className="text-3xl font-bold font-mono text-[#008B8B] dark:text-[#F3EEE4]">
               {clientProject.progress}%
             </div>
             <div className="w-full bg-black/10 dark:bg-white/10 h-3 rounded-full overflow-hidden">
-              <div className="bg-[#5A0718] dark:bg-[#F3EEE4] h-full rounded-full transition-all duration-1000" style={{ width: `${clientProject.progress}%` }} />
+              <div className="bg-[#008B8B] dark:bg-[#F3EEE4] h-full rounded-full transition-all duration-1000" style={{ width: `${clientProject.progress}%` }} />
             </div>
           </div>
 
@@ -144,7 +144,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
 
           <div className="text-[11px] text-[var(--text-muted)] pt-2 border-t border-[var(--border-subtle)] flex items-center justify-between">
             <span>إنجاز المرحلة:</span>
-            <span className="font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">{currentStage?.progress || 50}%</span>
+            <span className="font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">{currentStage?.progress || 50}%</span>
           </div>
         </div>
 
@@ -175,14 +175,14 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
         <div className="p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-xs space-y-3">
           <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
             <div className="flex items-center gap-2">
-              <Clock className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+              <Clock className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
               <h3 className="text-sm font-bold text-[var(--text-main)]">آخر تقرير موقعي ومستجدات التنفيذ</h3>
             </div>
             <span className="text-xs font-mono text-[var(--text-muted)]">{latestSiteUpdate.date}</span>
           </div>
 
           <div className="flex items-start gap-3">
-            <img src={latestSiteUpdate.engineerAvatar} alt="" className="w-9 h-9 rounded-full object-cover border border-[#5A0718]" />
+            <img src={latestSiteUpdate.engineerAvatar} alt="" className="w-9 h-9 rounded-full object-cover border border-[#008B8B]" />
             <div className="space-y-1">
               <div className="text-xs font-bold text-[var(--text-main)]">{latestSiteUpdate.engineerName} (مهندس الموقع)</div>
               <p className="text-xs text-[var(--text-muted)] leading-relaxed">{latestSiteUpdate.summary}</p>
@@ -198,7 +198,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
             <h3 className="text-sm font-bold text-[var(--text-main)]">معرض التصاميم ورندرات الـ 3D الخاصة بمشروعك</h3>
             <p className="text-xs text-[var(--text-muted)] mt-0.5">يمكنك الاطلاع على اللوحات، اعتمادها، أو طلب تعديلات مباشرة من فريق التصميم</p>
           </div>
-          <span className="px-3 py-1 rounded-full bg-[#5A0718]/10 text-[#5A0718] dark:text-[#F3EEE4] text-xs font-bold font-mono">
+          <span className="px-3 py-1 rounded-full bg-[#008B8B]/10 text-[#008B8B] dark:text-[#F3EEE4] text-xs font-bold font-mono">
             {projectDesignFiles.length} لوحة معمارية
           </span>
         </div>
@@ -219,7 +219,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
                       </span>
                     </div>
 
-                    <div className="absolute top-3 left-3 px-2.5 py-1 rounded bg-[#5A0718] text-[#F3EEE4] text-[10px] font-mono font-bold">
+                    <div className="absolute top-3 left-3 px-2.5 py-1 rounded bg-[#008B8B] text-[#F3EEE4] text-[10px] font-mono font-bold">
                       {file.version}
                     </div>
 
@@ -258,7 +258,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
                     className={`flex-1 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center justify-center gap-1 ${
                       file.isApproved
                         ? 'bg-emerald-600 text-white shadow-xs'
-                        : 'bg-[#5A0718] text-white hover:bg-[#72091F]'
+                        : 'bg-[#008B8B] text-white hover:bg-[#0F766E]'
                     }`}
                   >
                     <CheckCircle2 className="w-4 h-4" />
@@ -270,7 +270,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
                       setRevisionFile(file);
                       setRevisionComment('');
                     }}
-                    className="px-3 py-2 rounded-xl text-xs font-bold text-[var(--text-main)] bg-[var(--bg-surface)] border border-[var(--border-strong)] hover:border-[#5A0718] transition-all cursor-pointer flex items-center gap-1"
+                    className="px-3 py-2 rounded-xl text-xs font-bold text-[var(--text-main)] bg-[var(--bg-surface)] border border-[var(--border-strong)] hover:border-[#008B8B] transition-all cursor-pointer flex items-center gap-1"
                     title="طلب تعديل"
                   >
                     <MessageSquare className="w-4 h-4 text-amber-600" />
@@ -287,7 +287,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
       <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-6 shadow-xs space-y-4">
         <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
           <div className="flex items-center gap-2">
-            <Camera className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+            <Camera className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
             <h3 className="text-sm font-bold text-[var(--text-main)]">توثيق صور الموقع والمرحلة الميدانية</h3>
           </div>
         </div>
@@ -351,7 +351,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
                 placeholder="مثال: برجاء تعديل توزيع إضاءة الليد بالمجلس وزيادة درجات الإضاءة الدافئة، وتغيير رخام المدخل..."
                 value={revisionComment}
                 onChange={(e) => setRevisionComment(e.target.value)}
-                className="w-full p-3 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+                className="w-full p-3 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
               />
             </div>
 
@@ -365,7 +365,7 @@ export const ClientPortalPage: React.FC<ClientPortalPageProps> = ({ onShowToast 
               </button>
               <button
                 type="submit"
-                className="px-5 py-2 text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+                className="px-5 py-2 text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
               >
                 إرسال طلب التعديل للمهندسين
               </button>

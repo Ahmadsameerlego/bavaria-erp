@@ -62,8 +62,8 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <FileCheck className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <FileCheck className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>مستخلصات العملاء المطالب بها (Client Claims & Certificates)</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -76,7 +76,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
             setCertToEdit(null);
             setIsFormModalOpen(true);
           }}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4" />
           <span>إصدار مستخلص جديد</span>
@@ -91,7 +91,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
             placeholder="ابحث برقم المستخلص، البيان، العميل، أو المشروع..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
           />
           <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
@@ -101,7 +101,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
           <select
             value={selectedProjectId}
             onChange={(e) => setSelectedProjectId(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع المشاريع</option>
             {projects.map(p => (
@@ -112,7 +112,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
           <select
             value={selectedStatus}
             onChange={(e) => setSelectedStatus(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع حالات المستخلصات</option>
             <option value="Submitted">Submitted (مرفوع للعميل)</option>
@@ -152,7 +152,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
               <tbody className="divide-y divide-[var(--border-subtle)]">
                 {filteredCertificates.map((cert) => (
                   <tr key={cert.id} className="hover:bg-[var(--bg-surface-hover)] transition-colors">
-                    <td className="py-3.5 px-4 font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">
+                    <td className="py-3.5 px-4 font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">
                       {cert.code}
                     </td>
 
@@ -174,7 +174,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
 
                     <td className="py-3.5 px-4 font-mono text-xs">
                       <div className="text-emerald-600 dark:text-emerald-400 font-bold">محصل: {cert.paidAmount.toLocaleString()} ج.م</div>
-                      <div className="text-[#5A0718] dark:text-[#F3EEE4] font-bold mt-0.5">متبقي: {cert.remainingAmount.toLocaleString()} ج.م</div>
+                      <div className="text-[#008B8B] dark:text-[#F3EEE4] font-bold mt-0.5">متبقي: {cert.remainingAmount.toLocaleString()} ج.م</div>
                     </td>
 
                     <td className="py-3.5 px-4">
@@ -215,7 +215,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
                         {cert.paymentHistory && cert.paymentHistory.length > 0 && (
                           <button
                             onClick={() => setHistoryTarget(cert)}
-                            className="p-1 text-[var(--text-muted)] hover:text-[#5A0718]"
+                            className="p-1 text-[var(--text-muted)] hover:text-[#008B8B]"
                             title="سجل التحصيلات"
                           >
                             <Eye className="w-3.5 h-3.5" />
@@ -227,7 +227,7 @@ export const CertificatesPage: React.FC<CertificatesPageProps> = ({ onNavigate, 
                             setCertToEdit(cert);
                             setIsFormModalOpen(true);
                           }}
-                          className="p-1 text-[var(--text-muted)] hover:text-[#5A0718]"
+                          className="p-1 text-[var(--text-muted)] hover:text-[#008B8B]"
                         >
                           <Edit2 className="w-3.5 h-3.5" />
                         </button>

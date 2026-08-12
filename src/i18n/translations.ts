@@ -1,10 +1,10 @@
 export const translations = {
   ar: {
     // Brand & System
-    brandName: 'لوكس نِست',
-    brandSubtitle: 'للهندسة والتصميم الداخلي',
-    systemTitle: 'نظام لوكس نِست الإداري المتكامل',
-    tagline: 'الفخامة الهندسية والتميز الحرفي',
+    brandName: 'بافاريا',
+    brandSubtitle: 'ابتكارات وتصاميم . BID',
+    systemTitle: 'نظام بافاريا للإبتكار والتصميم الإداري',
+    tagline: 'الابتكار الهندسية والتميز في التصميم',
 
     // Nav Headers
     navMain: 'الرئيسية',
@@ -44,8 +44,8 @@ export const translations = {
     loggingIn: 'جاري التحقق من البيانات...',
     logout: 'تسجيل الخروج',
     demoCredentialsTitle: 'بيانات الاعتماد للتجربة الحية (Demo):',
-    demoAdminText: 'مدير النظام: admin@luxnest.com / demo123',
-    demoDesignerText: 'المصمم الرئيسي: designer@luxnest.com / demo123',
+    demoAdminText: 'مدير النظام: admin@bavaria-id.com / demo123',
+    demoDesignerText: 'المصمم الرئيسي: designer@bavaria-id.com / demo123',
 
     // Forgot password
     forgotTitle: 'استعادة كلمة المرور',
@@ -139,10 +139,10 @@ export const translations = {
   },
   en: {
     // Brand & System
-    brandName: 'LUXNEST',
-    brandSubtitle: 'Architecture & Interior Design',
-    systemTitle: 'Luxnest Architectural ERP System',
-    tagline: 'Architectural Elegance & Craftsmanship',
+    brandName: 'BAVARIA',
+    brandSubtitle: 'Innovations Designs . BID',
+    systemTitle: 'Bavaria Innovations Designs ERP',
+    tagline: 'Architectural Innovation & Design Excellence',
 
     // Nav Headers
     navMain: 'MAIN',
@@ -173,7 +173,7 @@ export const translations = {
     loginTitle: 'System Authentication',
     loginSubtitle: 'Enter your credentials to access the architectural management portal',
     emailLabel: 'Email Address',
-    emailPlaceholder: 'professional@luxnest.com',
+    emailPlaceholder: 'professional@bavaria-id.com',
     passwordLabel: 'Password',
     passwordPlaceholder: '••••••••',
     rememberMe: 'Remember me on this device',
@@ -182,8 +182,8 @@ export const translations = {
     loggingIn: 'Verifying credentials...',
     logout: 'Log Out',
     demoCredentialsTitle: 'Demo Credentials:',
-    demoAdminText: 'System Admin: admin@luxnest.com / demo123',
-    demoDesignerText: 'Lead Designer: designer@luxnest.com / demo123',
+    demoAdminText: 'System Admin: admin@bavaria-id.com / demo123',
+    demoDesignerText: 'Lead Designer: designer@bavaria-id.com / demo123',
 
     // Forgot password
     forgotTitle: 'Reset Password',

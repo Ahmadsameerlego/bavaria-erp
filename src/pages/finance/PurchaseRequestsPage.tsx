@@ -78,8 +78,8 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <FileText className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <FileText className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>طلبات الشراء والاعتماد (Purchase Requests)</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -92,7 +92,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
             setRequestToEdit(null);
             setIsFormModalOpen(true);
           }}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4" />
           <span>إنشاء طلب شراء جديد</span>
@@ -107,7 +107,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
             placeholder="ابحث برقم الطلب، الوصف، أو اسم المشروع..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
           />
           <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
@@ -117,7 +117,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
           <select
             value={selectedProjectId}
             onChange={(e) => setSelectedProjectId(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع المشاريع</option>
             {projects.map(p => (
@@ -128,7 +128,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
           <select
             value={selectedStatus}
             onChange={(e) => setSelectedStatus(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع الحالات</option>
             <option value="Pending Approval">Pending Approval (قيد الاعتماد)</option>
@@ -167,7 +167,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
               <tbody className="divide-y divide-[var(--border-subtle)]">
                 {filteredRequests.map((req) => (
                   <tr key={req.id} className="hover:bg-[var(--bg-surface-hover)] transition-colors">
-                    <td className="py-3.5 px-4 font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">
+                    <td className="py-3.5 px-4 font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">
                       {req.code}
                     </td>
 
@@ -215,7 +215,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
                         {req.status === 'Approved' && (
                           <button
                             onClick={() => handleConvertToPurchase(req)}
-                            className="px-3 py-1 rounded-lg text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] cursor-pointer flex items-center gap-1"
+                            className="px-3 py-1 rounded-lg text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] cursor-pointer flex items-center gap-1"
                           >
                             <ShoppingBag className="w-3.5 h-3.5" />
                             <span>تحويل لأمر شراء</span>
@@ -231,7 +231,7 @@ export const PurchaseRequestsPage: React.FC<PurchaseRequestsPageProps> = ({ onNa
                             setRequestToEdit(req);
                             setIsFormModalOpen(true);
                           }}
-                          className="p-1 text-[var(--text-muted)] hover:text-[#5A0718]"
+                          className="p-1 text-[var(--text-muted)] hover:text-[#008B8B]"
                         >
                           <Edit2 className="w-3.5 h-3.5" />
                         </button>

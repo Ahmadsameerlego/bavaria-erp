@@ -44,17 +44,17 @@ export const AppLayout: React.FC<AppLayoutProps> = ({ currentRoute, onNavigate, 
     return (
       <div className="min-h-screen bg-[var(--bg-base)] text-[var(--text-main)] transition-colors flex flex-col">
         {/* Client Portal Header */}
-        <header className="h-16 bg-[#5A0718] text-[#F3EEE4] px-4 sm:px-8 flex items-center justify-between shadow-md border-b border-[#3A0410] shrink-0 sticky top-0 z-40">
+        <header className="h-16 bg-[#0F172A] text-[#F8FAFC] px-4 sm:px-8 flex items-center justify-between shadow-md border-b border-teal-900/50 shrink-0 sticky top-0 z-40">
           <div className="flex items-center gap-3">
             <Logo variant="horizontal" size="sm" lightOnDark={true} />
-            <span className="hidden sm:inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-white/10 text-amber-300 border border-white/15">
+            <span className="hidden sm:inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-white/10 text-teal-300 border border-white/15">
               Client Portal • منظور العميل
             </span>
           </div>
 
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white/10 text-xs text-white">
-              <UserCheck className="w-4 h-4 text-amber-300" />
+              <UserCheck className="w-4 h-4 text-teal-300" />
               <span className="font-bold truncate max-w-[180px]">{user?.name}</span>
             </div>
 

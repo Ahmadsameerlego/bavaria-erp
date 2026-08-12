@@ -151,7 +151,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
             <select
               value={formData.projectId}
               onChange={(e) => handleProjectChange(e.target.value)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {projects.map(p => (
                 <option key={p.id} value={p.id}>{p.name} ({p.code})</option>
@@ -166,7 +166,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
             <select
               value={formData.clientId}
               onChange={(e) => setFormData({ ...formData, clientId: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {clients.map(c => (
                 <option key={c.id} value={c.id}>{c.name}</option>
@@ -183,7 +183,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
             <select
               value={formData.stageId}
               onChange={(e) => handleStageChange(e.target.value)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="">بدون ربط بمرحلة محددة</option>
               {projectStages.map(stg => (
@@ -202,7 +202,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
               max="100"
               value={formData.completionPercent}
               onChange={(e) => setFormData({ ...formData, completionPercent: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -217,7 +217,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
             placeholder="مثال: مستخلص جاري #001 عن إنجاز 70% من أعمال تأسيس شبكات الكهرباء والسباكة"
             value={formData.description}
             onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -232,7 +232,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
               min="1"
               value={formData.grossAmount}
               onChange={(e) => setFormData({ ...formData, grossAmount: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -245,7 +245,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
               min="0"
               value={formData.deductions}
               onChange={(e) => setFormData({ ...formData, deductions: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs font-mono bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs font-mono bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -268,7 +268,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
               type="date"
               value={formData.issueDate}
               onChange={(e) => setFormData({ ...formData, issueDate: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -280,7 +280,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
               type="date"
               value={formData.dueDate}
               onChange={(e) => setFormData({ ...formData, dueDate: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -295,7 +295,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
           </button>
           <button
             type="submit"
-            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg shadow-sm cursor-pointer"
+            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg shadow-sm cursor-pointer"
           >
             حفظ وإصدار المستخلص
           </button>

@@ -60,7 +60,7 @@ export const Modal: React.FC<ModalProps> = ({
         {/* Fixed Header */}
         <div className="shrink-0 flex items-center justify-between px-6 py-4 border-b border-[var(--border-subtle)] bg-[var(--bg-base)]">
           <div>
-            <h3 className="text-base sm:text-lg font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight">
+            <h3 className="text-base sm:text-lg font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight">
               {title}
             </h3>
             {subtitle && (
@@ -70,7 +70,7 @@ export const Modal: React.FC<ModalProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#5A0718] hover:bg-[var(--bg-surface-hover)] transition-colors cursor-pointer shrink-0"
+            className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#008B8B] hover:bg-[var(--bg-surface-hover)] transition-colors cursor-pointer shrink-0"
             aria-label="Close"
           >
             <X className="w-5 h-5" />

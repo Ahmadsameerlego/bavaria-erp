@@ -52,9 +52,9 @@ export const Toast: React.FC<ToastProps> = ({
     info: {
       icon: Info,
       border: 'border-burgundy/30',
-      bg: 'bg-[#5A0718]/10 dark:bg-[#5A0718]/30',
-      text: 'text-[#5A0718] dark:text-[#F3EEE4]',
-      iconColor: 'text-[#5A0718] dark:text-[#F3EEE4]'
+      bg: 'bg-[#008B8B]/10 dark:bg-[#008B8B]/30',
+      text: 'text-[#008B8B] dark:text-[#F3EEE4]',
+      iconColor: 'text-[#008B8B] dark:text-[#F3EEE4]'
     }
   }[type];
 

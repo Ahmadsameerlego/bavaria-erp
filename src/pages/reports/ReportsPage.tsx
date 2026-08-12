@@ -81,8 +81,8 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <BarChart3 className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <BarChart3 className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>التقارير الإدارية والملخصات التشغيلية (Executive Reports)</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -107,7 +107,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
             onClick={() => setActiveReportTab('projects')}
             className={`flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
               activeReportTab === 'projects'
-                ? 'bg-[#5A0718] text-[#F3EEE4] shadow-xs'
+                ? 'bg-[#008B8B] text-[#F3EEE4] shadow-xs'
                 : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
             }`}
           >
@@ -119,7 +119,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
             onClick={() => setActiveReportTab('financials')}
             className={`flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
               activeReportTab === 'financials'
-                ? 'bg-[#5A0718] text-[#F3EEE4] shadow-xs'
+                ? 'bg-[#008B8B] text-[#F3EEE4] shadow-xs'
                 : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
             }`}
           >
@@ -131,7 +131,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
             onClick={() => setActiveReportTab('attendance')}
             className={`flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
               activeReportTab === 'attendance'
-                ? 'bg-[#5A0718] text-[#F3EEE4] shadow-xs'
+                ? 'bg-[#008B8B] text-[#F3EEE4] shadow-xs'
                 : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
             }`}
           >
@@ -147,7 +147,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
             <select
               value={selectedProjectId}
               onChange={(e) => setSelectedProjectId(e.target.value)}
-              className="w-full sm:w-56 px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg font-semibold focus:outline-none focus:border-[#5A0718]"
+              className="w-full sm:w-56 px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg font-semibold focus:outline-none focus:border-[#008B8B]"
             >
               <option value="ALL">جميع المشاريع</option>
               {projects.map(p => (
@@ -162,7 +162,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
               placeholder="البحث بالتقرير..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+              className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
             />
             <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
           </div>
@@ -190,7 +190,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
                   const fin = getProjectFinancials(p.id);
                   return (
                     <tr key={p.id} className="hover:bg-[var(--bg-surface-hover)]">
-                      <td className="py-3.5 px-4 font-mono font-bold text-[#5A0718] dark:text-[#F3EEE4]">{p.code}</td>
+                      <td className="py-3.5 px-4 font-mono font-bold text-[#008B8B] dark:text-[#F3EEE4]">{p.code}</td>
                       <td className="py-3.5 px-4">
                         <div className="font-bold text-[var(--text-main)]">{p.name}</div>
                         <div className="text-[10px] text-[var(--text-muted)]">{p.clientName}</div>
@@ -240,7 +240,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ onNavigate, onShowToas
                       <td className="py-3.5 px-4 font-mono font-bold text-emerald-600">{fin.collectedAmount.toLocaleString()} ج.م</td>
                       <td className="py-3.5 px-4 font-mono font-bold text-blue-600">{fin.outstandingReceivables.toLocaleString()} ج.م</td>
                       <td className="py-3.5 px-4 font-mono font-bold text-amber-600">{fin.actualCost.toLocaleString()} ج.م</td>
-                      <td className="py-3.5 px-4 font-mono text-[#5A0718] dark:text-[#F3EEE4]">{fin.committedCost.toLocaleString()} ج.م</td>
+                      <td className="py-3.5 px-4 font-mono text-[#008B8B] dark:text-[#F3EEE4]">{fin.committedCost.toLocaleString()} ج.م</td>
                     </tr>
                   );
                 })}

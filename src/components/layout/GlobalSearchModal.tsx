@@ -99,7 +99,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({
       <div className="relative z-10 w-full max-w-2xl text-right bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-strong)] shadow-2xl overflow-hidden animate-fade-in">
           {/* Input Bar */}
           <div className="flex items-center px-4 py-3.5 border-b border-[var(--border-subtle)] bg-[var(--bg-base)]">
-            <Search className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4] shrink-0" />
+            <Search className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4] shrink-0" />
             <input
               type="text"
               autoFocus
@@ -137,7 +137,7 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({
                       className="w-full flex items-center justify-between p-3 rounded-xl hover:bg-[var(--bg-surface-hover)] transition-colors text-right cursor-pointer"
                     >
                       <div className="flex items-center gap-3">
-                        <div className="w-9 h-9 rounded-lg bg-[#5A0718]/10 dark:bg-white/10 flex items-center justify-center text-[#5A0718] dark:text-[#F3EEE4]">
+                        <div className="w-9 h-9 rounded-lg bg-[#008B8B]/10 dark:bg-white/10 flex items-center justify-center text-[#008B8B] dark:text-[#F3EEE4]">
                           <Icon className="w-4 h-4" />
                         </div>
                         <div>

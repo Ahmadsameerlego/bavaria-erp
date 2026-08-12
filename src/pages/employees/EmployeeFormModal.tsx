@@ -93,7 +93,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
         role: formData.roleAr,
         roleAr: formData.roleAr,
         phone: formData.phone,
-        email: formData.email || `${formData.name.split(' ')[0].toLowerCase()}@luxnest.com`,
+        email: formData.email || `${formData.name.split(' ')[0].toLowerCase()}@bavaria-id.com`,
         workerType: formData.workerType,
         workerTypeAr: formData.workerTypeAr,
         trade: formData.trade,
@@ -124,7 +124,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
               placeholder="مثال: علي مصطفى السيد"
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -137,7 +137,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
               placeholder="Ali Mostafa El-Sayed"
               value={formData.nameEn}
               onChange={(e) => setFormData({ ...formData, nameEn: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -150,7 +150,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
             <select
               value={formData.workerType}
               onChange={(e) => handleWorkerTypeChange(e.target.value as WorkerType)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Site Engineer">مهندس موقع (Site Engineer)</option>
               <option value="Technician">فني متخصص (Technician)</option>
@@ -166,7 +166,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
             <select
               value={formData.trade}
               onChange={(e) => setFormData({ ...formData, trade: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Electrical">كهرباء وحساسات</option>
               <option value="Plumbing">سباكة وصرف</option>
@@ -188,7 +188,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
               placeholder="مثال: معلم تكييف وتمديدات دائرية"
               value={formData.roleAr}
               onChange={(e) => setFormData({ ...formData, roleAr: e.target.value, role: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -202,7 +202,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
               placeholder="+20 100 000 0000"
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -214,7 +214,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
           <select
             value={formData.currentProjectId}
             onChange={(e) => setFormData({ ...formData, currentProjectId: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="">غير مسند حالياً (متاح للعمل)</option>
             {projects.map(p => (
@@ -233,7 +233,7 @@ export const EmployeeFormModal: React.FC<EmployeeFormModalProps> = ({
           </button>
           <button
             type="submit"
-            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
           >
             حفظ السجل
           </button>

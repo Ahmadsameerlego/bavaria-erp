@@ -189,11 +189,11 @@ export const DesignPage: React.FC<DesignPageProps> = ({
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
             {currentSubTab === 'renders' ? (
-              <PenTool className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+              <PenTool className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             ) : (
-              <CheckSquare className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+              <CheckSquare className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             )}
             <span>
               {currentSubTab === 'renders'
@@ -224,7 +224,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               setEditingTask(null);
               setIsAddTaskOpen(true);
             }}
-            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
+            className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
           >
             <Plus className="w-4 h-4" />
             <span>إضافة مهمة تصميمية جديدة</span>
@@ -240,7 +240,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
             onClick={() => setCurrentSubTab('renders')}
             className={`flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
               currentSubTab === 'renders'
-                ? 'bg-[#5A0718] text-[#F3EEE4] shadow-xs'
+                ? 'bg-[#008B8B] text-[#F3EEE4] shadow-xs'
                 : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
             }`}
           >
@@ -252,7 +252,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
             onClick={() => setCurrentSubTab('tasks')}
             className={`flex-1 md:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-all cursor-pointer ${
               currentSubTab === 'tasks'
-                ? 'bg-[#5A0718] text-[#F3EEE4] shadow-xs'
+                ? 'bg-[#008B8B] text-[#F3EEE4] shadow-xs'
                 : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
             }`}
           >
@@ -265,11 +265,11 @@ export const DesignPage: React.FC<DesignPageProps> = ({
         <div className="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto">
           {/* Project Filter Select */}
           <div className="flex items-center gap-2 w-full sm:w-auto">
-            <Building2 className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4] shrink-0" />
+            <Building2 className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4] shrink-0" />
             <select
               value={selectedProjectId}
               onChange={(e) => setSelectedProjectId(e.target.value)}
-              className="w-full sm:w-64 px-3 py-2 text-xs font-bold bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+              className="w-full sm:w-64 px-3 py-2 text-xs font-bold bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
             >
               <option value="ALL">جميع المشاريع المعمارية</option>
               {projects.map(p => (
@@ -285,7 +285,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               placeholder="ابحث بالاسم والمشروع..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+              className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
             />
             <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
           </div>
@@ -313,7 +313,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                 return (
                   <div
                     key={file.id}
-                    className="group rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/50 shadow-xs overflow-hidden transition-all flex flex-col"
+                    className="group rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/50 shadow-xs overflow-hidden transition-all flex flex-col"
                   >
                     {/* Render Image Thumbnail */}
                     <div className="relative h-52 bg-black overflow-hidden cursor-pointer" onClick={() => setPreviewFile(file)}>
@@ -326,7 +326,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
 
                       {/* Top Badges */}
                       <div className="absolute top-3 left-3 rtl:right-auto ltr:right-3 flex items-center gap-2">
-                        <span className="px-2.5 py-1 rounded-md bg-[#5A0718] text-[#F3EEE4] text-[10px] font-mono font-bold shadow-sm">
+                        <span className="px-2.5 py-1 rounded-md bg-[#008B8B] text-[#F3EEE4] text-[10px] font-mono font-bold shadow-sm">
                           {file.version}
                         </span>
                         <span className="px-2.5 py-1 rounded-md bg-black/60 backdrop-blur-xs text-white text-[10px] font-bold">
@@ -367,7 +367,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                       <div className="pt-3 border-t border-[var(--border-subtle)] flex items-center justify-between">
                         <button
                           onClick={() => setPreviewFile(file)}
-                          className="px-3 py-1.5 rounded-lg text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 hover:bg-[#5A0718]/20 transition-all flex items-center gap-1.5 cursor-pointer"
+                          className="px-3 py-1.5 rounded-lg text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 hover:bg-[#008B8B]/20 transition-all flex items-center gap-1.5 cursor-pointer"
                         >
                           <Eye className="w-3.5 h-3.5" />
                           <span>معاينة مكبرة</span>
@@ -381,7 +381,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                           className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer flex items-center gap-1 ${
                             file.isApproved
                               ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30'
-                              : 'bg-[var(--bg-base)] text-[var(--text-muted)] border border-[var(--border-strong)] hover:text-[#5A0718]'
+                              : 'bg-[var(--bg-base)] text-[var(--text-muted)] border border-[var(--border-strong)] hover:text-[#008B8B]'
                           }`}
                         >
                           {file.isApproved ? (
@@ -423,7 +423,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                 return (
                   <div
                     key={task.id}
-                    className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/40 shadow-xs transition-all space-y-4"
+                    className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/40 shadow-xs transition-all space-y-4"
                   >
                     {/* Task Header Info */}
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -434,7 +434,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                           <StatusBadge status={task.statusAr} variant="project" size="sm" />
                         </div>
                         <div className="flex items-center gap-3 text-xs text-[var(--text-muted)]">
-                          <span className="flex items-center gap-1 font-semibold text-[#5A0718] dark:text-[#F3EEE4]">
+                          <span className="flex items-center gap-1 font-semibold text-[#008B8B] dark:text-[#F3EEE4]">
                             <Building2 className="w-3.5 h-3.5" />
                             <span>{task.projectName}</span>
                           </span>
@@ -463,7 +463,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                             });
                             setIsAddFileOpen(true);
                           }}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-colors cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-colors cursor-pointer"
                         >
                           <Upload className="w-3.5 h-3.5" />
                           <span>رفع نسخة رندر جديد</span>
@@ -484,7 +484,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                             });
                             setIsAddTaskOpen(true);
                           }}
-                          className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#5A0718] hover:bg-[var(--bg-surface-hover)]"
+                          className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#008B8B] hover:bg-[var(--bg-surface-hover)]"
                           title="تعديل"
                         >
                           <Edit2 className="w-4 h-4" />
@@ -504,7 +504,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                     {taskFiles.length > 0 && (
                       <div className="pt-3 border-t border-[var(--border-subtle)]">
                         <h4 className="text-xs font-bold text-[var(--text-muted)] mb-2 flex items-center gap-1.5">
-                          <FileText className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                          <FileText className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                           <span>إصدارات الملفات المعمارية لهذه المهمة ({taskFiles.length}):</span>
                         </h4>
 
@@ -513,13 +513,13 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                             <div key={file.id} className="p-3 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2">
                               <div className="flex items-center justify-between text-xs font-bold">
                                 <span className="truncate">{file.name}</span>
-                                <span className="px-2 py-0.5 rounded bg-[#5A0718] text-[#F3EEE4] text-[10px] font-mono">{file.version}</span>
+                                <span className="px-2 py-0.5 rounded bg-[#008B8B] text-[#F3EEE4] text-[10px] font-mono">{file.version}</span>
                               </div>
 
                               <div className="flex items-center justify-between text-[11px] pt-1">
                                 <button
                                   onClick={() => setPreviewFile(file)}
-                                  className="text-xs font-semibold text-[#5A0718] dark:text-[#F3EEE4] hover:underline flex items-center gap-1"
+                                  className="text-xs font-semibold text-[#008B8B] dark:text-[#F3EEE4] hover:underline flex items-center gap-1"
                                 >
                                   <Eye className="w-3.5 h-3.5" />
                                   <span>معاينة الراندر</span>
@@ -533,7 +533,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                                   className={`px-2.5 py-1 rounded text-[10px] font-bold transition-colors cursor-pointer ${
                                     file.isApproved
                                       ? 'bg-emerald-500/10 text-emerald-600'
-                                      : 'bg-gray-500/10 text-[var(--text-muted)] hover:text-[#5A0718]'
+                                      : 'bg-gray-500/10 text-[var(--text-muted)] hover:text-[#008B8B]'
                                   }`}
                                 >
                                   {file.isApproved ? 'معتمد للمالك ✓' : 'اعتماد النسخة'}
@@ -567,7 +567,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
             <select
               value={taskForm.projectId}
               onChange={(e) => setTaskForm({ ...taskForm, projectId: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {projects.map(p => (
                 <option key={p.id} value={p.id}>{p.name} ({p.code})</option>
@@ -585,7 +585,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               placeholder="مثال: رندر 3D لمجلس الضيوف ومخططات النجارة"
               value={taskForm.name}
               onChange={(e) => setTaskForm({ ...taskForm, name: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -597,7 +597,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               <select
                 value={taskForm.assignedDesignerId}
                 onChange={(e) => setTaskForm({ ...taskForm, assignedDesignerId: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 {designers.map(d => (
                   <option key={d.id} value={d.id}>{d.name} ({d.roleAr})</option>
@@ -612,7 +612,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               <select
                 value={taskForm.priority}
                 onChange={(e) => setTaskForm({ ...taskForm, priority: e.target.value as DesignTask['priority'] })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="High">عالية (High)</option>
                 <option value="Medium">متوسطة (Medium)</option>
@@ -629,7 +629,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               type="date"
               value={taskForm.dueDate}
               onChange={(e) => setTaskForm({ ...taskForm, dueDate: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -643,7 +643,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
             </button>
             <button
               type="submit"
-              className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm"
+              className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm"
             >
               حفظ المهمة
             </button>
@@ -668,7 +668,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               required
               value={fileForm.name}
               onChange={(e) => setFileForm({ ...fileForm, name: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -681,7 +681,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
                 type="text"
                 value={fileForm.version}
                 onChange={(e) => setFileForm({ ...fileForm, version: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718] font-mono font-bold"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B] font-mono font-bold"
               />
             </div>
 
@@ -692,7 +692,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
               <select
                 value={fileForm.fileType}
                 onChange={(e) => setFileForm({ ...fileForm, fileType: e.target.value as DesignFile['fileType'] })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               >
                 <option value="3D Render">رندر 3D ثلاثي الأبعاد</option>
                 <option value="CAD Drawing">مخطط CAD تنفيذي</option>
@@ -712,7 +712,7 @@ export const DesignPage: React.FC<DesignPageProps> = ({
             </button>
             <button
               type="submit"
-              className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm"
+              className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm"
             >
               حفظ الإصدار
             </button>

@@ -118,7 +118,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
             <select
               value={formData.projectId}
               onChange={(e) => setFormData({ ...formData, projectId: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {projects.map(p => (
                 <option key={p.id} value={p.id}>{p.name} ({p.code})</option>
@@ -133,7 +133,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
             <select
               value={formData.requestedById}
               onChange={(e) => setFormData({ ...formData, requestedById: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {employees.map(emp => (
                 <option key={emp.id} value={emp.id}>{emp.name} ({emp.roleAr})</option>
@@ -152,7 +152,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
             placeholder="مثال: توريد أسلاك السويدي الكهربائية 6 مم للدور الأول"
             value={formData.description}
             onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -165,7 +165,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
               type="text"
               value={formData.category}
               onChange={(e) => setFormData({ ...formData, category: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -178,7 +178,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
               min="1"
               value={formData.quantity}
               onChange={(e) => setFormData({ ...formData, quantity: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -192,7 +192,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
               min="1"
               value={formData.estimatedAmount}
               onChange={(e) => setFormData({ ...formData, estimatedAmount: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -205,7 +205,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
             <select
               value={formData.supplierId}
               onChange={(e) => setFormData({ ...formData, supplierId: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {suppliers.map(sup => (
                 <option key={sup.id} value={sup.id}>{sup.name} ({sup.categoryAr})</option>
@@ -221,7 +221,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
               type="date"
               value={formData.requiredDate}
               onChange={(e) => setFormData({ ...formData, requiredDate: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -235,7 +235,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
             placeholder="مبررات الاحتياج بالموقع أو مواصفات خاصة..."
             value={formData.notes}
             onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -249,7 +249,7 @@ export const PurchaseRequestModal: React.FC<PurchaseRequestModalProps> = ({
           </button>
           <button
             type="submit"
-            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg transition-colors shadow-sm cursor-pointer"
+            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg transition-colors shadow-sm cursor-pointer"
           >
             رفع الطلب للاعتماد
           </button>

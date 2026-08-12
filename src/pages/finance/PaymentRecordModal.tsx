@@ -94,7 +94,7 @@ export const PaymentRecordModal: React.FC<PaymentRecordModalProps> = ({
             min="1"
             value={formData.amount}
             onChange={(e) => setFormData({ ...formData, amount: Number(e.target.value) })}
-            className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -106,7 +106,7 @@ export const PaymentRecordModal: React.FC<PaymentRecordModalProps> = ({
             <select
               value={formData.paymentMethod}
               onChange={(e) => setFormData({ ...formData, paymentMethod: e.target.value as PaymentMethod })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Cash">نقداً (Cash)</option>
               <option value="Bank Transfer">تحويل بنكي (Bank Transfer)</option>
@@ -121,7 +121,7 @@ export const PaymentRecordModal: React.FC<PaymentRecordModalProps> = ({
             <select
               value={formData.treasurySource}
               onChange={(e) => setFormData({ ...formData, treasurySource: e.target.value as TreasurySource })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Main Cash">الخزينة الرئيسية للمكتب</option>
               <option value="CIB Bank Account">حساب البنك التجاري الدولي CIB</option>
@@ -138,7 +138,7 @@ export const PaymentRecordModal: React.FC<PaymentRecordModalProps> = ({
             placeholder="رقم العملية البنكية أو ملاحظات الصرف..."
             value={formData.notes}
             onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 

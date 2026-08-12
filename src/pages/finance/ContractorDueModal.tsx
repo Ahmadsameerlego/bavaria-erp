@@ -136,7 +136,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
             <select
               value={formData.projectId}
               onChange={(e) => handleProjectChange(e.target.value)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {projects.map(p => (
                 <option key={p.id} value={p.id}>{p.name} ({p.code})</option>
@@ -151,7 +151,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
             <select
               value={formData.workerId}
               onChange={(e) => setFormData({ ...formData, workerId: e.target.value })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               {employees.map(emp => (
                 <option key={emp.id} value={emp.id}>{emp.name} ({emp.roleAr})</option>
@@ -168,7 +168,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
             <select
               value={formData.stageId}
               onChange={(e) => handleStageChange(e.target.value)}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="">بدون ربط بمرحلة</option>
               {projectStages.map(stg => (
@@ -187,7 +187,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
               max="100"
               value={formData.completionPercent}
               onChange={(e) => setFormData({ ...formData, completionPercent: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
         </div>
@@ -202,7 +202,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
             placeholder="مثال: أعمال تجميع الخراطيم وتأسيس العلب واللوحات الفرعية للدور الأول"
             value={formData.workDescription}
             onChange={(e) => setFormData({ ...formData, workDescription: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -217,7 +217,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
               min="1"
               value={formData.agreedAmount}
               onChange={(e) => setFormData({ ...formData, agreedAmount: Number(e.target.value) })}
-              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             />
           </div>
 
@@ -241,7 +241,7 @@ export const ContractorDueModal: React.FC<ContractorDueModalProps> = ({
           </button>
           <button
             type="submit"
-            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] rounded-lg shadow-sm cursor-pointer"
+            className="px-5 py-2 text-xs font-semibold text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] rounded-lg shadow-sm cursor-pointer"
           >
             رفع الإذن للاعتماد
           </button>

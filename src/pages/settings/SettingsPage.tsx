@@ -35,7 +35,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
   return (
     <div className="max-w-4xl mx-auto space-y-6 animate-fade-in pb-12">
       <div>
-        <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4]">
+        <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4]">
           {t('settingsTitle')}
         </h2>
         <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -49,7 +49,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
           onClick={() => setActiveTab('profile')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'profile'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -61,7 +61,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
           onClick={() => setActiveTab('appearance')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'appearance'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -73,7 +73,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
           onClick={() => setActiveTab('language')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'language'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -85,7 +85,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
           onClick={() => setActiveTab('notifications')}
           className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold transition-colors whitespace-nowrap cursor-pointer ${
             activeTab === 'notifications'
-              ? 'bg-[#5A0718] text-[#F3EEE4]'
+              ? 'bg-[#008B8B] text-[#F3EEE4]'
               : 'text-[var(--text-muted)] hover:bg-[var(--bg-surface-hover)]'
           }`}
         >
@@ -102,12 +102,12 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
               <img
                 src={user?.avatar}
                 alt={user?.name}
-                className="w-16 h-16 rounded-xl object-cover border-2 border-[#5A0718]"
+                className="w-16 h-16 rounded-xl object-cover border-2 border-[#008B8B]"
               />
               <div>
                 <h4 className="text-sm font-bold text-[var(--text-main)]">{user?.name}</h4>
                 <p className="text-xs text-[var(--text-muted)] mt-0.5">{user?.role}</p>
-                <span className="inline-block px-2 py-0.5 text-[10px] font-semibold bg-[#5A0718]/10 text-[#5A0718] dark:text-[#F3EEE4] rounded mt-2">
+                <span className="inline-block px-2 py-0.5 text-[10px] font-semibold bg-[#008B8B]/10 text-[#008B8B] dark:text-[#F3EEE4] rounded mt-2">
                   {user?.department}
                 </span>
               </div>
@@ -122,7 +122,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                   type="text"
                   value={profileData.name}
                   onChange={(e) => setProfileData({ ...profileData, name: e.target.value })}
-                  className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                  className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
                 />
               </div>
 
@@ -134,7 +134,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                   type="email"
                   value={profileData.email}
                   onChange={(e) => setProfileData({ ...profileData, email: e.target.value })}
-                  className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                  className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
                 />
               </div>
             </div>
@@ -147,7 +147,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 type="text"
                 value={profileData.role}
                 onChange={(e) => setProfileData({ ...profileData, role: e.target.value })}
-                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+                className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
               />
             </div>
           </div>
@@ -163,17 +163,17 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 onClick={() => setTheme('light')}
                 className={`p-4 rounded-xl border text-right transition-all cursor-pointer ${
                   theme === 'light'
-                    ? 'border-[#5A0718] bg-[#5A0718]/5 ring-2 ring-[#5A0718]'
+                    ? 'border-[#008B8B] bg-[#008B8B]/5 ring-2 ring-[#008B8B]'
                     : 'border-[var(--border-subtle)] hover:bg-[var(--bg-surface-hover)]'
                 }`}
               >
                 <div className="w-full h-20 rounded-lg bg-[#FAF8F5] border border-gray-200 p-2 mb-3 flex flex-col justify-between">
-                  <div className="h-3 w-16 bg-[#5A0718] rounded" />
+                  <div className="h-3 w-16 bg-[#008B8B] rounded" />
                   <div className="h-6 w-full bg-white rounded border border-gray-100" />
                 </div>
                 <div className="flex items-center justify-between text-xs font-bold text-[var(--text-main)]">
                   <span>الوضع الفاتح المعماري (Light Mode)</span>
-                  {theme === 'light' && <Check className="w-4 h-4 text-[#5A0718]" />}
+                  {theme === 'light' && <Check className="w-4 h-4 text-[#008B8B]" />}
                 </div>
                 <p className="text-[11px] text-[var(--text-muted)] mt-1">الوضع الافتراضي ذو الخلفيات العاجية والحدود العنابية الهادئة</p>
               </button>
@@ -183,19 +183,19 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 onClick={() => setTheme('dark')}
                 className={`p-4 rounded-xl border text-right transition-all cursor-pointer ${
                   theme === 'dark'
-                    ? 'border-[#5A0718] bg-[#5A0718]/5 ring-2 ring-[#5A0718]'
+                    ? 'border-[#008B8B] bg-[#008B8B]/5 ring-2 ring-[#008B8B]'
                     : 'border-[var(--border-subtle)] hover:bg-[var(--bg-surface-hover)]'
                 }`}
               >
-                <div className="w-full h-20 rounded-lg bg-[#11080A] border border-stone-800 p-2 mb-3 flex flex-col justify-between">
-                  <div className="h-3 w-16 bg-[#F3EEE4] rounded" />
-                  <div className="h-6 w-full bg-[#1B1013] rounded border border-stone-800" />
+                <div className="w-full h-20 rounded-lg bg-[#0B0F19] border border-slate-800 p-2 mb-3 flex flex-col justify-between">
+                  <div className="h-3 w-16 bg-[#14B8A6] rounded" />
+                  <div className="h-6 w-full bg-[#0F172A] rounded border border-slate-800" />
                 </div>
                 <div className="flex items-center justify-between text-xs font-bold text-[var(--text-main)]">
                   <span>الوضع الداكن الفاخر (Luxury Dark Mode)</span>
-                  {theme === 'dark' && <Check className="w-4 h-4 text-[#F3EEE4]" />}
+                  {theme === 'dark' && <Check className="w-4 h-4 text-[#14B8A6]" />}
                 </div>
-                <p className="text-[11px] text-[var(--text-muted)] mt-1">أسلوب داكن فاخر يحافظ على هوية Burgundy / Ivory</p>
+                <p className="text-[11px] text-[var(--text-muted)] mt-1">أسلوب داكن معماري يناسب هوية بافاريا للإبتكار والتصميم (Bavaria Teal)</p>
               </button>
             </div>
           </div>
@@ -211,13 +211,13 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 onClick={() => setLanguage('ar')}
                 className={`p-4 rounded-xl border text-right transition-all cursor-pointer ${
                   language === 'ar'
-                    ? 'border-[#5A0718] bg-[#5A0718]/5 ring-2 ring-[#5A0718]'
+                    ? 'border-[#008B8B] bg-[#008B8B]/5 ring-2 ring-[#008B8B]'
                     : 'border-[var(--border-subtle)] hover:bg-[var(--bg-surface-hover)]'
                 }`}
               >
                 <div className="flex items-center justify-between text-xs font-bold text-[var(--text-main)] mb-1">
                   <span>اللغة العربية (RTL)</span>
-                  {language === 'ar' && <Check className="w-4 h-4 text-[#5A0718]" />}
+                  {language === 'ar' && <Check className="w-4 h-4 text-[#008B8B]" />}
                 </div>
                 <p className="text-[11px] text-[var(--text-muted)]">اللغة الرسمية والافتراضية للنظام من اليمين لليسار</p>
               </button>
@@ -227,13 +227,13 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 onClick={() => setLanguage('en')}
                 className={`p-4 rounded-xl border text-right transition-all cursor-pointer ${
                   language === 'en'
-                    ? 'border-[#5A0718] bg-[#5A0718]/5 ring-2 ring-[#5A0718]'
+                    ? 'border-[#008B8B] bg-[#008B8B]/5 ring-2 ring-[#008B8B]'
                     : 'border-[var(--border-subtle)] hover:bg-[var(--bg-surface-hover)]'
                 }`}
               >
                 <div className="flex items-center justify-between text-xs font-bold text-[var(--text-main)] mb-1">
                   <span>English (LTR)</span>
-                  {language === 'en' && <Check className="w-4 h-4 text-[#5A0718]" />}
+                  {language === 'en' && <Check className="w-4 h-4 text-[#008B8B]" />}
                 </div>
                 <p className="text-[11px] text-[var(--text-muted)]">International layout direction LTR</p>
               </button>
@@ -252,7 +252,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 type="checkbox"
                 checked={emailNotifs}
                 onChange={(e) => setEmailNotifs(e.target.checked)}
-                className="w-4 h-4 accent-[#5A0718] cursor-pointer"
+                className="w-4 h-4 accent-[#008B8B] cursor-pointer"
               />
             </div>
 
@@ -265,7 +265,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 type="checkbox"
                 checked={taskNotifs}
                 onChange={(e) => setTaskNotifs(e.target.checked)}
-                className="w-4 h-4 accent-[#5A0718] cursor-pointer"
+                className="w-4 h-4 accent-[#008B8B] cursor-pointer"
               />
             </div>
 
@@ -278,7 +278,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
                 type="checkbox"
                 checked={designNotifs}
                 onChange={(e) => setDesignNotifs(e.target.checked)}
-                className="w-4 h-4 accent-[#5A0718] cursor-pointer"
+                className="w-4 h-4 accent-[#008B8B] cursor-pointer"
               />
             </div>
           </div>
@@ -288,7 +288,7 @@ export const SettingsPage: React.FC<SettingsPageProps> = ({ onShowToast }) => {
         <div className="flex justify-end pt-4 border-t border-[var(--border-subtle)]">
           <button
             type="submit"
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md active:scale-95 cursor-pointer"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md active:scale-95 cursor-pointer"
           >
             <Save className="w-4 h-4" />
             <span>{t('savePreferences')}</span>

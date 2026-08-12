@@ -79,7 +79,7 @@ export const ClientPaymentModal: React.FC<ClientPaymentModalProps> = ({
           </div>
           <div className="flex items-center justify-between text-[11px] text-[var(--text-muted)]">
             <span>المحصل سابقاً: <strong className="text-[var(--text-main)] font-mono">{certificate.paidAmount.toLocaleString()} ج.م</strong></span>
-            <span>المتبقي المطلوب: <strong className="text-[#5A0718] dark:text-[#F3EEE4] font-mono">{certificate.remainingAmount.toLocaleString()} ج.م</strong></span>
+            <span>المتبقي المطلوب: <strong className="text-[#008B8B] dark:text-[#F3EEE4] font-mono">{certificate.remainingAmount.toLocaleString()} ج.م</strong></span>
           </div>
         </div>
 
@@ -94,7 +94,7 @@ export const ClientPaymentModal: React.FC<ClientPaymentModalProps> = ({
             max={certificate.remainingAmount}
             value={formData.amount}
             onChange={(e) => setFormData({ ...formData, amount: Number(e.target.value) })}
-            className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs font-mono font-bold bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 
@@ -106,7 +106,7 @@ export const ClientPaymentModal: React.FC<ClientPaymentModalProps> = ({
             <select
               value={formData.paymentMethod}
               onChange={(e) => setFormData({ ...formData, paymentMethod: e.target.value as PaymentMethod })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="Bank Transfer">تحويل بنكي (Bank Transfer)</option>
               <option value="Cash">نقداً (Cash)</option>
@@ -121,7 +121,7 @@ export const ClientPaymentModal: React.FC<ClientPaymentModalProps> = ({
             <select
               value={formData.destinationAccount}
               onChange={(e) => setFormData({ ...formData, destinationAccount: e.target.value as TreasurySource })}
-              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="CIB Bank Account">حساب البنك التجاري الدولي CIB</option>
               <option value="Main Cash">الخزينة الرئيسية للمكتب</option>
@@ -138,7 +138,7 @@ export const ClientPaymentModal: React.FC<ClientPaymentModalProps> = ({
             placeholder="رقم العملية البنكية أو ملاحظات التحصيل..."
             value={formData.notes}
             onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="w-full px-3 py-2 text-xs bg-[var(--bg-surface)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           />
         </div>
 

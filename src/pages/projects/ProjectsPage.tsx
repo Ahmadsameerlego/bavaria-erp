@@ -83,8 +83,8 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <Building2 className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <Building2 className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>المشاريع الهندسية والمعمارية ({projects.length})</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -97,7 +97,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
             setProjectToEdit(null);
             setIsFormModalOpen(true);
           }}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#5A0718] hover:bg-[#72091F] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-bold text-xs text-[#F3EEE4] bg-[#008B8B] hover:bg-[#0F766E] transition-all shadow-md active:scale-95 cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4" />
           <span>{t('newProject')}</span>
@@ -112,7 +112,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
             placeholder="ابحث باسم المشروع، الكود، العميل، أو الموقع..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#5A0718]"
+            className="w-full pl-9 rtl:pl-3 rtl:pr-9 pr-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg text-[var(--text-main)] focus:outline-none focus:border-[#008B8B]"
           />
           <Search className="w-4 h-4 text-[var(--text-muted)] absolute right-3 rtl:right-3 ltr:left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
@@ -122,7 +122,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
           <select
             value={filterStatus}
             onChange={(e) => setFilterStatus(e.target.value)}
-            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+            className="px-3 py-2 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
           >
             <option value="ALL">جميع الحالات</option>
             <option value="Planning">Planning (قيد التخطيط)</option>
@@ -151,7 +151,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
           {filteredProjects.map((prj) => (
             <div
               key={prj.id}
-              className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#5A0718]/40 shadow-xs transition-all flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[#008B8B]/40 shadow-xs transition-all flex flex-col justify-between"
             >
               <div>
                 {/* Header Badge & Code */}
@@ -163,7 +163,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                 {/* Project Name & Category */}
                 <h3
                   onClick={() => onSelectProjectDetails(prj.id)}
-                  className="text-base font-bold text-[var(--text-main)] hover:text-[#5A0718] transition-colors cursor-pointer line-clamp-1"
+                  className="text-base font-bold text-[var(--text-main)] hover:text-[#008B8B] transition-colors cursor-pointer line-clamp-1"
                 >
                   {language === 'ar' ? prj.name : prj.nameEn}
                 </h3>
@@ -176,7 +176,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
 
                 {/* Client Info */}
                 <div className="flex items-center gap-2 text-xs text-[var(--text-muted)] mt-3">
-                  <UserCheck className="w-3.5 h-3.5 text-[#5A0718] dark:text-[#F3EEE4]" />
+                  <UserCheck className="w-3.5 h-3.5 text-[#008B8B] dark:text-[#F3EEE4]" />
                   <span className="truncate">{language === 'ar' ? prj.clientName : prj.clientNameEn}</span>
                 </div>
 
@@ -188,10 +188,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                   </div>
                   <div className="flex items-center justify-between text-xs font-bold">
                     <span className="text-[var(--text-muted)]">نسبة الإنجاز:</span>
-                    <span className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{prj.progress}%</span>
+                    <span className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{prj.progress}%</span>
                   </div>
                   <div className="w-full bg-black/10 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
-                    <div className="bg-[#5A0718] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${prj.progress}%` }} />
+                    <div className="bg-[#008B8B] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${prj.progress}%` }} />
                   </div>
                 </div>
               </div>
@@ -210,7 +210,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                     />
                   ))}
                   {prj.assignedTeam.length > 3 && (
-                    <div className="w-7 h-7 rounded-full bg-[#5A0718] text-[#F3EEE4] text-[10px] font-bold flex items-center justify-center border-2 border-[var(--bg-surface)]">
+                    <div className="w-7 h-7 rounded-full bg-[#008B8B] text-[#F3EEE4] text-[10px] font-bold flex items-center justify-center border-2 border-[var(--bg-surface)]">
                       +{prj.assignedTeam.length - 3}
                     </div>
                   )}
@@ -220,7 +220,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                 <div className="flex items-center gap-1">
                   <button
                     onClick={() => onSelectProjectDetails(prj.id)}
-                    className="p-1.5 rounded-lg text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 hover:bg-[#5A0718]/20 transition-colors"
+                    className="p-1.5 rounded-lg text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 hover:bg-[#008B8B]/20 transition-colors"
                     title="فتح تفاصيل المشروع"
                   >
                     <ExternalLink className="w-4 h-4" />
@@ -230,7 +230,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                       setProjectToEdit(prj);
                       setIsFormModalOpen(true);
                     }}
-                    className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#5A0718] hover:bg-[var(--bg-surface-hover)]"
+                    className="p-1.5 rounded-lg text-[var(--text-muted)] hover:text-[#008B8B] hover:bg-[var(--bg-surface-hover)]"
                     title="تعديل"
                   >
                     <Edit2 className="w-4 h-4" />

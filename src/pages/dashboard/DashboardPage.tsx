@@ -97,21 +97,21 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
   return (
     <div className="space-y-6 animate-fade-in pb-12">
       {/* Welcome Banner & Executive Title */}
-      <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#5A0718] via-[#4A0513] to-[#30030D] text-[#F3EEE4] shadow-xl relative overflow-hidden border border-[#72091F]/30">
-        <div className="absolute inset-0 bg-grid-pattern opacity-15 pointer-events-none" />
-        <div className="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-[#72091F]/30 blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#C59B27]/10 blur-3xl pointer-events-none" />
+      <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#008B8B] via-[#0F766E] to-[#0F172A] text-[#F8FAFC] shadow-xl relative overflow-hidden border border-[#0F766E]/40">
+        <div className="absolute inset-0 bg-grid-pattern opacity-20 pointer-events-none" />
+        <div className="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-[#14B8A6]/20 blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-24 -right-24 w-80 h-80 rounded-full bg-[#008B8B]/30 blur-3xl pointer-events-none" />
 
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold tracking-wide uppercase mb-3 backdrop-blur-xs border border-white/10 text-[#F3EEE4]">
-              <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-              <span>LUXNEST ERP — Executive Management Overview</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-xs font-semibold tracking-wide uppercase mb-3 backdrop-blur-xs border border-white/15 text-[#F8FAFC]">
+              <span className="w-2 h-2 rounded-full bg-teal-300 animate-pulse" />
+              <span>BAVARIA ERP — Executive Management Overview</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl font-serif font-bold tracking-tight text-[#F3EEE4]">
+            <h2 className="text-2xl sm:text-3xl font-sans font-bold tracking-tight text-[#F8FAFC]">
               لوحة القيادة الإدارية والمالية الشاملة
             </h2>
-            <p className="text-xs sm:text-sm text-white/80 mt-2 max-w-xl leading-relaxed">
+            <p className="text-xs sm:text-sm text-slate-200 mt-2 max-w-xl leading-relaxed">
               "الشركة واقفة فين دلوقتي؟" — رؤية متكاملة لنسب الإنجاز، التحصيلات، التدفقات النقدية، والتكاليف الميدانية الحقيقية.
             </p>
           </div>
@@ -120,7 +120,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
           <div className="flex flex-wrap items-center gap-2.5 shrink-0">
             <button
               onClick={() => setIsProjectModalOpen(true)}
-              className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#F3EEE4] text-[#5A0718] font-bold text-xs hover:bg-white transition-all shadow-md active:scale-95 cursor-pointer"
+              className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#F3EEE4] text-[#008B8B] font-bold text-xs hover:bg-white transition-all shadow-md active:scale-95 cursor-pointer"
             >
               <Plus className="w-4 h-4 stroke-[2.5]" />
               <span>{t('newProject')}</span>
@@ -149,7 +149,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
         <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-xs">
           <div className="flex items-center justify-between text-[var(--text-muted)] mb-2">
             <span className="text-xs font-semibold">المشاريع النشطة</span>
-            <div className="w-8 h-8 rounded-lg bg-[#5A0718]/10 text-[#5A0718] dark:text-[#F3EEE4] flex items-center justify-center">
+            <div className="w-8 h-8 rounded-lg bg-[#008B8B]/10 text-[#008B8B] dark:text-[#F3EEE4] flex items-center justify-center">
               <Building2 className="w-4 h-4" />
             </div>
           </div>
@@ -212,7 +212,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
         <div className="p-5 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-xs space-y-1">
           <div className="flex items-center justify-between text-xs font-semibold text-[var(--text-muted)]">
             <span>إجمالي عقود المشاريع (Contract Value)</span>
-            <Coins className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+            <Coins className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
           </div>
           <div className="text-xl font-bold text-[var(--text-main)] font-mono">{companyContractValue.toLocaleString()} ج.م</div>
           <div className="text-[10px] text-[var(--text-muted)]">إجمالي المبيعات المعتمدة</div>
@@ -262,7 +262,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
               </div>
               <button
                 onClick={() => onNavigate('/projects')}
-                className="flex items-center gap-1 text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] hover:underline"
+                className="flex items-center gap-1 text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] hover:underline"
               >
                 <span>جميع المشاريع</span>
                 <ArrowIcon className="w-3.5 h-3.5" />
@@ -303,9 +303,9 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
                         <td className="py-3 px-3">
                           <div className="flex items-center gap-2">
                             <div className="w-16 bg-black/10 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
-                              <div className="bg-[#5A0718] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${prj.progress}%` }} />
+                              <div className="bg-[#008B8B] dark:bg-[#F3EEE4] h-full rounded-full" style={{ width: `${prj.progress}%` }} />
                             </div>
-                            <span className="font-mono text-[11px] font-bold text-[#5A0718] dark:text-[#F3EEE4]">{prj.progress}%</span>
+                            <span className="font-mono text-[11px] font-bold text-[#008B8B] dark:text-[#F3EEE4]">{prj.progress}%</span>
                           </div>
                         </td>
                         <td className="py-3 px-3 font-mono font-bold">{fin.contractValue.toLocaleString()} ج.م</td>
@@ -427,7 +427,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigate, onShow
           <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-5 shadow-xs space-y-4">
             <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
               <div className="flex items-center gap-2">
-                <Activity className="w-4 h-4 text-[#5A0718] dark:text-[#F3EEE4]" />
+                <Activity className="w-4 h-4 text-[#008B8B] dark:text-[#F3EEE4]" />
                 <h3 className="text-sm font-bold text-[var(--text-main)]">سجل الأنشطة والأحداث الحديثة</h3>
               </div>
             </div>

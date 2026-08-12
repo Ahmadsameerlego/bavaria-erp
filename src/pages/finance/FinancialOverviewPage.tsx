@@ -65,8 +65,8 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
       {/* Header Bar */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="text-xl font-bold text-[#5A0718] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
-            <PieChart className="w-5 h-5 text-[#5A0718] dark:text-[#F3EEE4]" />
+          <h2 className="text-xl font-bold text-[#008B8B] dark:text-[#F3EEE4] tracking-tight flex items-center gap-2">
+            <PieChart className="w-5 h-5 text-[#008B8B] dark:text-[#F3EEE4]" />
             <span>الملخص المالي والميزانيات (Financial Overview & Control)</span>
           </h2>
           <p className="text-xs text-[var(--text-muted)] mt-1">
@@ -77,7 +77,7 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
         <div className="flex flex-wrap items-center gap-2">
           <button
             onClick={() => onNavigate('/certificates')}
-            className="px-3 py-2 rounded-xl text-xs font-bold text-white bg-[#5A0718] hover:bg-[#72091F] transition-all cursor-pointer flex items-center gap-1.5"
+            className="px-3 py-2 rounded-xl text-xs font-bold text-white bg-[#008B8B] hover:bg-[#0F766E] transition-all cursor-pointer flex items-center gap-1.5"
           >
             <FileCheck className="w-4 h-4" />
             <span>المستخلصات والتحصيلات</span>
@@ -128,7 +128,7 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
 
         <div className="p-4 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-xs">
           <div className="text-[11px] font-semibold text-[var(--text-muted)] mb-1">الالتزامات (Committed)</div>
-          <div className="text-lg font-bold font-mono text-[#5A0718] dark:text-[#F3EEE4]">
+          <div className="text-lg font-bold font-mono text-[#008B8B] dark:text-[#F3EEE4]">
             {totalCommittedCosts.toLocaleString()} ج.م
           </div>
           <div className="text-[10px] text-[var(--text-muted)] mt-1 font-mono">أوامر ومستحقات غير مسددة</div>
@@ -156,7 +156,7 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
             <select
               value={selectedProjectId}
               onChange={(e) => setSelectedProjectId(e.target.value)}
-              className="px-3 py-1.5 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#5A0718]"
+              className="px-3 py-1.5 text-xs bg-[var(--bg-base)] border border-[var(--border-strong)] rounded-lg focus:outline-none focus:border-[#008B8B]"
             >
               <option value="ALL">جميع المشاريع</option>
               {projects.map(p => (
@@ -207,7 +207,7 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
                       {fin.actualCost.toLocaleString()} ج.م
                     </td>
 
-                    <td className="py-3.5 px-4 font-mono text-[#5A0718] dark:text-[#F3EEE4]">
+                    <td className="py-3.5 px-4 font-mono text-[#008B8B] dark:text-[#F3EEE4]">
                       {fin.committedCost.toLocaleString()} ج.م
                     </td>
 
@@ -219,7 +219,7 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
                         <div className="w-full bg-black/10 dark:bg-white/10 h-1.5 rounded-full overflow-hidden">
                           <div
                             className={`h-full rounded-full ${
-                              fin.budgetUsedPercent > 85 ? 'bg-rose-600' : 'bg-[#5A0718] dark:bg-[#F3EEE4]'
+                              fin.budgetUsedPercent > 85 ? 'bg-rose-600' : 'bg-[#008B8B] dark:bg-[#F3EEE4]'
                             }`}
                             style={{ width: `${fin.budgetUsedPercent}%` }}
                           />
@@ -230,7 +230,7 @@ export const FinancialOverviewPage: React.FC<FinancialOverviewPageProps> = ({
                     <td className="py-3.5 px-4">
                       <button
                         onClick={() => onNavigate(`/projects?id=${prj.id}` as RoutePath)}
-                        className="px-3 py-1 rounded-lg text-xs font-bold text-[#5A0718] dark:text-[#F3EEE4] bg-[#5A0718]/10 hover:bg-[#5A0718]/20 transition-all cursor-pointer flex items-center gap-1"
+                        className="px-3 py-1 rounded-lg text-xs font-bold text-[#008B8B] dark:text-[#F3EEE4] bg-[#008B8B]/10 hover:bg-[#008B8B]/20 transition-all cursor-pointer flex items-center gap-1"
                       >
                         <span>صفحة المشروع</span>
                         <ArrowIcon className="w-3.5 h-3.5" />

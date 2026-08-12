@@ -14,12 +14,12 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [isAuthenticated, setIsAuthenticated] = useState<boolean>(() => {
-    return localStorage.getItem('luxnest_auth') === 'true' || localStorage.getItem('lumiere_auth') === 'true';
+    return localStorage.getItem('bavaria_auth') === 'true' || localStorage.getItem('bavaria_auth') === 'true';
   });
   
   const [user, setUser] = useState<User | null>(() => {
-    const saved = localStorage.getItem('luxnest_user') || localStorage.getItem('lumiere_user');
-    return saved ? JSON.parse(saved) : ((localStorage.getItem('luxnest_auth') === 'true' || localStorage.getItem('lumiere_auth') === 'true') ? INITIAL_USER : null);
+    const saved = localStorage.getItem('bavaria_user') || localStorage.getItem('bavaria_user');
+    return saved ? JSON.parse(saved) : ((localStorage.getItem('bavaria_auth') === 'true' || localStorage.getItem('bavaria_auth') === 'true') ? INITIAL_USER : null);
   });
 
   const [isLoading, setIsLoading] = useState<boolean>(false);
@@ -31,11 +31,11 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
     const cleanEmail = email.toLowerCase().trim();
 
-    // CLIENT DEMO ACCOUNT (client@demo.com / demo123)
-    if (cleanEmail === 'client@demo.com' && (pass === 'demo123' || pass === 'client123')) {
+    // CLIENT DEMO ACCOUNT
+    if ((cleanEmail === 'client@bavaria-id.com' || cleanEmail === 'client@demo.com') && (pass === 'demo123' || pass === 'client123')) {
       const clientUser: User = {
         id: 'cli-usr-1',
-        email: 'client@demo.com',
+        email: 'client@bavaria-id.com',
         name: 'المهندس أحمد فؤاد الشريف (مالك المشروع)',
         nameEn: 'Eng. Ahmed Al-Sharif (Client)',
         role: 'client',
@@ -46,18 +46,18 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
       setIsAuthenticated(true);
       setUser(clientUser);
-      localStorage.setItem('luxnest_auth', 'true');
-      localStorage.setItem('luxnest_user', JSON.stringify(clientUser));
+      localStorage.setItem('bavaria_auth', 'true');
+      localStorage.setItem('bavaria_user', JSON.stringify(clientUser));
       setIsLoading(false);
       return true;
     }
 
     // ADMIN & DESIGNER DEMO ACCOUNTS
-    const validAdminEmails = ['admin@luxnest.com', 'designer@luxnest.com', 'admin@lumiere.com', 'designer@lumiere.com'];
-    if ((validAdminEmails.includes(cleanEmail) || cleanEmail.includes('admin')) && (pass === 'demo123' || pass === 'admin123')) {
+    const validAdminEmails = ['admin@bavaria-id.com', 'designer@bavaria-id.com', 'admin@bavaria-id.com', 'designer@bavaria-id.com'];
+    if ((validAdminEmails.includes(cleanEmail) || cleanEmail.includes('admin') || cleanEmail.includes('bavaria')) && (pass === 'demo123' || pass === 'admin123')) {
       const loggedUser: User = {
         ...INITIAL_USER,
-        email: cleanEmail.replace('lumiere.com', 'luxnest.com'),
+        email: cleanEmail.includes('designer') ? 'designer@bavaria-id.com' : 'admin@bavaria-id.com',
         name: cleanEmail.includes('designer') ? 'المصممة سارة المهيدب' : INITIAL_USER.name,
         nameEn: cleanEmail.includes('designer') ? 'Arch. Sarah Al-Muhaidib' : INITIAL_USER.nameEn,
         role: cleanEmail.includes('designer') ? 'المصمم الرئيسي للمشروعات' : INITIAL_USER.role,
@@ -66,8 +66,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
       setIsAuthenticated(true);
       setUser(loggedUser);
-      localStorage.setItem('luxnest_auth', 'true');
-      localStorage.setItem('luxnest_user', JSON.stringify(loggedUser));
+      localStorage.setItem('bavaria_auth', 'true');
+      localStorage.setItem('bavaria_user', JSON.stringify(loggedUser));
       setIsLoading(false);
       return true;
     }
@@ -79,10 +79,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const logout = () => {
     setIsAuthenticated(false);
     setUser(null);
-    localStorage.removeItem('luxnest_auth');
-    localStorage.removeItem('luxnest_user');
-    localStorage.removeItem('lumiere_auth');
-    localStorage.removeItem('lumiere_user');
+    localStorage.removeItem('bavaria_auth');
+    localStorage.removeItem('bavaria_user');
+    localStorage.removeItem('bavaria_auth');
+    localStorage.removeItem('bavaria_user');
   };
 
   return (

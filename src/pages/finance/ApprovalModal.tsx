@@ -108,7 +108,7 @@ export const ApprovalModal: React.FC<ApprovalModalProps> = ({
         <div className="p-4 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2.5 text-xs">
           <div className="flex items-center justify-between font-bold">
             <span className="text-[var(--text-muted)]">كود الطلب:</span>
-            <span className="font-mono text-[#5A0718] dark:text-[#F3EEE4]">{code}</span>
+            <span className="font-mono text-[#008B8B] dark:text-[#F3EEE4]">{code}</span>
           </div>
 
           <div className="flex items-center justify-between">

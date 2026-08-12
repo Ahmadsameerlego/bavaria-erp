@@ -122,7 +122,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
     : (isCollapsed ? ChevronRight : ChevronLeft);
 
   const sidebarContent = (
-    <div className="flex flex-col h-full bg-[var(--bg-sidebar)] text-[var(--text-on-burgundy)] border-l border-r border-[#3A0410] dark:border-[#220E14] select-none transition-all duration-300">
+    <div className="flex flex-col h-full bg-[var(--bg-sidebar)] text-[var(--text-on-burgundy)] border-l border-r border-teal-900/40 dark:border-slate-800 select-none transition-all duration-300">
       {/* Brand Header */}
       <div className="h-16 flex items-center justify-between px-4 border-b border-white/10 shrink-0">
         {!isCollapsed ? (
@@ -167,12 +167,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
                   }}
                   className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-medium transition-all duration-150 cursor-pointer ${
                     isActive
-                      ? 'bg-white/15 text-white font-bold shadow-xs backdrop-blur-xs border border-white/10'
+                      ? 'bg-teal-700/30 text-white font-bold shadow-xs backdrop-blur-xs border border-teal-500/30'
                       : 'text-white/75 hover:bg-white/10 hover:text-white'
                   }`}
                   title={isCollapsed ? (language === 'ar' ? item.labelAr : item.labelEn) : undefined}
                 >
-                  <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-amber-300' : 'text-white/80'}`} />
+                  <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-teal-300' : 'text-white/80'}`} />
                   {!isCollapsed && (
                     <span className="truncate">{language === 'ar' ? item.labelAr : item.labelEn}</span>
                   )}
