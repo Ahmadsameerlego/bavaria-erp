@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-burgundy: #5A0718;
+    --color-burgundy-light: #72091F;
+    --color-burgundy-dark: #3E0410;
+    --color-burgundy-subtle: rgba(90, 7, 24, 0.06);
+    --color-burgundy-border: rgba(90, 7, 24, 0.15);
+    
+    --color-ivory: #F3EEE4;
+    --color-ivory-light: #FAF7F2;
+    --color-ivory-dark: #E6DDD0;
+    
+    --bg-base: #FAF8F5;
+    --bg-surface: #FFFFFF;
+    --bg-surface-hover: #F6F2EB;
+    --bg-card: #FFFFFF;
+    --bg-sidebar: #5A0718;
+    
+    --text-main: #2A171C;
+    --text-muted: #7A696D;
+    --text-on-burgundy: #F3EEE4;
+    --text-on-burgundy-muted: rgba(243, 238, 228, 0.7);
+
+    --border-subtle: #EBE4D8;
+    --border-strong: #D9CFC1;
+
+    --gold-accent: #C59B27;
+    --gold-subtle: rgba(197, 155, 39, 0.12);
+
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+
+    --font-ar: 'Cairo', system-ui, -apple-system, sans-serif;
+    --font-en: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .dark {
+    --bg-base: #11080A;
+    --bg-surface: #1B1013;
+    --bg-surface-hover: #26171C;
+    --bg-card: #1B1013;
+    --bg-sidebar: #160A0D;
+
+    --text-main: #F3EEE4;
+    --text-muted: #A8999C;
+
+    --border-subtle: #2C1A20;
+    --border-strong: #3F262F;
+
+    --color-burgundy-subtle: rgba(243, 238, 228, 0.05);
+    --color-burgundy-border: rgba(243, 238, 228, 0.15);
+  }
+}
+
+body {
+  font-family: var(--font-ar);
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+[lang="en"] body {
+  font-family: var(--font-en);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(90, 7, 24, 0.2);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(243, 238, 228, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5A0718;
+}
+
+/* Glassmorphism accent (ultra subtle) */
+.architectural-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .architectural-glass {
+  background: rgba(27, 16, 19, 0.85);
+}
+
+/* Fine grid pattern for architectural background */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(90, 7, 24, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(90, 7, 24, 0.03) 1px, transparent 1px);
+}
+
+.dark .bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(243, 238, 228, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 238, 228, 0.03) 1px, transparent 1px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
